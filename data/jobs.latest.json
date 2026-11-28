@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-11-27T14:58:10.806Z",
-  "total": 81,
+  "updatedAt": "2026-11-28T14:07:15.958Z",
+  "total": 80,
   "jobs": [
+    {
+      "id": "77246fe2b52c7c96",
+      "title": "Responsable Marketing et Communication",
+      "company": "Confidentiel",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-marketing-et-communication-recrutement-confidentiel-casablanca-189065.html",
+      "sourceId": "offre-emploi-responsable-marketing-et-communication-recrutement-confidentiel-casablanca-189065.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable Marketing et Communication a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable marketing et communication|confidentiel|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
     {
       "id": "807129cee799cda7",
       "title": "Poste Technicien Frigoriste – Rabat Salé – Salé, FM GLOBAL",
@@ -35,7 +68,7 @@
         ]
       },
       "dedupeKey": "poste technicien frigoriste rabat sale sale fm global|fm global|sale",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "b5f5ae449fc08e9a",
@@ -65,7 +98,7 @@
         ]
       },
       "dedupeKey": "poste technicien frigoriste rabat sale|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "b4ea692121ad0ec0",
@@ -101,7 +134,7 @@
         ]
       },
       "dedupeKey": "conseiller commercial btob en telephonie hf rabat mcc|mcc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "d011f81cfb221e5c",
@@ -129,29 +162,391 @@
         ]
       },
       "dedupeKey": "conseiller commercial btob en telephonie hf",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "9be45b43d7bbefd5",
-      "title": "Stagiaire en comptabilité",
-      "company": "Gsm Al Maghrib",
+      "id": "1e45db5823324868",
+      "title": "Auditeur Interne | Berges du Lac (Tunisie)",
+      "company": "Confidentiel Berges Du",
+      "city": "Lac",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-auditeur-interne-recrutement-confidentiel-berges-du-lac-189064.html",
+      "sourceId": "offre-emploi-auditeur-interne-recrutement-confidentiel-berges-du-lac-189064.html",
+      "tags": [
+        "rekrute",
+        "confidentiel berges du",
+        "lac",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Auditeur Interne | Berges du Lac (Tunisie) a Lac. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "auditeur interne berges du lac tunisie|confidentiel berges du|lac",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "62941d09fe474fe6",
+      "title": "Pharmacien(ne) responsable",
+      "company": "Akdital Al",
+      "city": "Al Hoceima",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-pharmacienne-responsable-recrutement-akdital-al-hoceima-189063.html",
+      "sourceId": "offre-emploi-pharmacienne-responsable-recrutement-akdital-al-hoceima-189063.html",
+      "tags": [
+        "rekrute",
+        "akdital al",
+        "al hoceima",
+        "general"
+      ],
+      "ourSnippet": "Poste de Pharmacien(ne) responsable a Al Hoceima. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "pharmacienne responsable|akdital al|al hoceima",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "d0fb49e2808c374e",
+      "title": "Contrôleur Permanent De Niveau 2 Risque Opérationnel - Junior",
+      "company": "Societe Generale Gsc",
       "city": "Casablanca",
-      "contract": "Stage",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-controleur-permanent-de-niveau-2-risque-operationnel---junior-recrutement-societe-generale-gsc-casablanca-187870.html",
+      "sourceId": "offre-emploi-controleur-permanent-de-niveau-2-risque-operationnel---junior-recrutement-societe-generale-gsc-casablanca-187870.html",
+      "tags": [
+        "rekrute",
+        "societe generale gsc",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Contrôleur Permanent De Niveau 2 Risque Opérationnel - Junior a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "controleur permanent de niveau 2 risque operationnel - junior|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "40548ef2a026acc7",
+      "title": "Consultant(e) SOX spécialisé(e) sur l'environnement SAP ECC",
+      "company": "Dxc Cdg",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-consultante-sox-specialisee-sur-lenvironnement-sap-ecc-recrutement-dxc---cdg-casablanca-189062.html",
+      "sourceId": "offre-emploi-consultante-sox-specialisee-sur-lenvironnement-sap-ecc-recrutement-dxc---cdg-casablanca-189062.html",
+      "tags": [
+        "rekrute",
+        "dxc cdg",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Consultant(e) SOX spécialisé(e) sur l'environnement SAP ECC a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "consultante sox specialisee sur lenvironnement sap ecc|dxc cdg|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "ac79606e4dbedea3",
+      "title": "Foundever Fès recrute des chargés de clientèles bilingues Anglais/Français",
+      "company": "Foundever Ex Sitel Group",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-foundever-fes-recrute-des-charges-de-clienteles-bilingues-anglaisfrancais-recrutement-foundever-ex-sitel-group-fes-189061.html",
+      "sourceId": "offre-emploi-foundever-fes-recrute-des-charges-de-clienteles-bilingues-anglaisfrancais-recrutement-foundever-ex-sitel-group-fes-189061.html",
+      "tags": [
+        "rekrute",
+        "foundever ex sitel group",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Foundever Fès recrute des chargés de clientèles bilingues Anglais/Français a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "foundever fes recrute des charges de clienteles bilingues anglaisfrancais|foundever ex sitel group|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "045bc441ae24ef4a",
+      "title": "Software Engineer – Automotive Telematics & Test Automation",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-software-engineer-automotive-telematics-test-automation-recrutement-alten-maroc-fes-189059.html",
+      "sourceId": "offre-emploi-software-engineer-automotive-telematics-test-automation-recrutement-alten-maroc-fes-189059.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Software Engineer – Automotive Telematics & Test Automation a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "software engineer automotive telematics test automation|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "7e79adf96841643e",
+      "title": "Pilote PEPP / Secteur Automobile",
+      "company": "Alten Maroc",
+      "city": "Tetouan",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-pilote-pepp-secteur-automobile-recrutement-alten-maroc-tetouan-189060.html",
+      "sourceId": "offre-emploi-pilote-pepp-secteur-automobile-recrutement-alten-maroc-tetouan-189060.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "tetouan",
+        "general"
+      ],
+      "ourSnippet": "Poste de Pilote PEPP / Secteur Automobile a Tetouan. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "pilote pepp secteur automobile|alten maroc|tetouan",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "8050f51bc48509df",
+      "title": "Agentic AI - Forward Deployed Engineer",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-agentic-ai---forward-deployed-engineer-recrutement-alten-maroc-fes-189057.html",
+      "sourceId": "offre-emploi-agentic-ai---forward-deployed-engineer-recrutement-alten-maroc-fes-189057.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Agentic AI - Forward Deployed Engineer a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "agentic ai - forward deployed engineer|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "eb89ca9f6d4503c6",
+      "title": "Approvisionneur",
+      "company": "Alten Maroc",
+      "city": "Tetouan",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-approvisionneur-recrutement-alten-maroc-tetouan-189058.html",
+      "sourceId": "offre-emploi-approvisionneur-recrutement-alten-maroc-tetouan-189058.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "tetouan",
+        "general"
+      ],
+      "ourSnippet": "Poste de Approvisionneur a Tetouan. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "approvisionneur|alten maroc|tetouan",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "073d5c5837cfe898",
+      "title": "Content creator",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-content-creator-recrutement-alten-maroc-fes-189054.html",
+      "sourceId": "offre-emploi-content-creator-recrutement-alten-maroc-fes-189054.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Content creator a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "content creator|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "a785f18f9d5320e2",
+      "title": "Ingénieur pédagogique 3D Expérience - Formateur technique 3DX",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-pedagogique-3d-experience---formateur-technique-3dx-recrutement-alten-maroc-fes-189055.html",
+      "sourceId": "offre-emploi-ingenieur-pedagogique-3d-experience---formateur-technique-3dx-recrutement-alten-maroc-fes-189055.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Ingénieur pédagogique 3D Expérience - Formateur technique 3DX a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur pedagogique 3d experience - formateur technique 3dx|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "e4bc5d40a7297ecb",
+      "title": "Data Engineer (Tracey, Trace-Tools)",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
       "experience": "1-3",
       "remote": "Unknown",
       "category": "Tech",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-en-comptabilite-recrutement-gsm-al-maghrib-casablanca-189025.html",
-      "sourceId": "offre-emploi-stagiaire-en-comptabilite-recrutement-gsm-al-maghrib-casablanca-189025.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-data-engineer-tracey-trace-tools-recrutement-alten-maroc-fes-189056.html",
+      "sourceId": "offre-emploi-data-engineer-tracey-trace-tools-recrutement-alten-maroc-fes-189056.html",
       "tags": [
         "rekrute",
-        "stage",
-        "gsm al maghrib",
-        "casablanca",
+        "alten maroc",
+        "fes",
         "tech"
       ],
-      "ourSnippet": "Poste de Stagiaire en comptabilité a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Data Engineer (Tracey, Trace-Tools) a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -162,95 +557,29 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "stagiaire en comptabilite|gsm al maghrib|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "data engineer tracey trace-tools|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "dbd334f74bc3346d",
-      "title": "Qa / Testeur Senior",
-      "company": "Consult It Aix En",
-      "city": "Aix En Provence",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-qa-testeur-senior-recrutement-consult-it-aix-en-provence-189024.html",
-      "sourceId": "offre-emploi-qa-testeur-senior-recrutement-consult-it-aix-en-provence-189024.html",
-      "tags": [
-        "rekrute",
-        "consult it aix en",
-        "aix en provence",
-        "general"
-      ],
-      "ourSnippet": "Poste de Qa / Testeur Senior a Aix En Provence. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "qa testeur senior|consult it aix en|aix en provence",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "d70a64e24f65ba66",
-      "title": "Business Analyst Senior",
-      "company": "Consult It Aix En",
-      "city": "Aix En Provence",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-business-analyst-senior-recrutement-consult-it-aix-en-provence-189023.html",
-      "sourceId": "offre-emploi-business-analyst-senior-recrutement-consult-it-aix-en-provence-189023.html",
-      "tags": [
-        "rekrute",
-        "consult it aix en",
-        "aix en provence",
-        "general"
-      ],
-      "ourSnippet": "Poste de Business Analyst Senior a Aix En Provence. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "business analyst senior|consult it aix en|aix en provence",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "a384d4101956f980",
-      "title": "CRM Manager",
-      "company": "Confidentiel",
-      "city": "Casablanca",
+      "id": "983bded0ba23a15c",
+      "title": "Process Engineer",
+      "company": "Alten Maroc",
+      "city": "Fes",
       "contract": "CDI",
       "experience": "3-5",
       "remote": "Unknown",
       "category": "General",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-crm-manager-recrutement-confidentiel-casablanca-189022.html",
-      "sourceId": "offre-emploi-crm-manager-recrutement-confidentiel-casablanca-189022.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-process-engineer-recrutement-alten-maroc-fes-189051.html",
+      "sourceId": "offre-emploi-process-engineer-recrutement-alten-maroc-fes-189051.html",
       "tags": [
         "rekrute",
-        "confidentiel",
-        "casablanca",
+        "alten maroc",
+        "fes",
         "general"
       ],
-      "ourSnippet": "Poste de CRM Manager a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Process Engineer a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -261,29 +590,127 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "crm manager|confidentiel|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "process engineer|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "09ab9309ac18983a",
-      "title": "Agent Comptable",
-      "company": "Atlas Online",
-      "city": "Casablanca",
+      "id": "f64352e45968358e",
+      "title": "QA & Test Engineer – Quality Standards Integration & Code Validation",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-qa-test-engineer-quality-standards-integration-code-validation-recrutement-alten-maroc-fes-189053.html",
+      "sourceId": "offre-emploi-qa-test-engineer-quality-standards-integration-code-validation-recrutement-alten-maroc-fes-189053.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "fes",
+        "tech"
+      ],
+      "ourSnippet": "Poste de QA & Test Engineer – Quality Standards Integration & Code Validation a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "qa test engineer quality standards integration code validation|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "9357924097583014",
+      "title": "E-Bom Pilote",
+      "company": "Alten Maroc",
+      "city": "Tetouan",
+      "contract": "CDI",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-e-bom-pilote-recrutement-alten-maroc-tetouan-189049.html",
+      "sourceId": "offre-emploi-e-bom-pilote-recrutement-alten-maroc-tetouan-189049.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "tetouan",
+        "general"
+      ],
+      "ourSnippet": "Poste de E-Bom Pilote a Tetouan. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "e-bom pilote|alten maroc|tetouan",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "0709f155f9f71e1f",
+      "title": "Automotive Safety Software Testing Senior",
+      "company": "Alten Maroc",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-automotive-safety-software-testing-senior-recrutement-alten-maroc-fes-189050.html",
+      "sourceId": "offre-emploi-automotive-safety-software-testing-senior-recrutement-alten-maroc-fes-189050.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Automotive Safety Software Testing Senior a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "automotive safety software testing senior|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "92a73a2c3ee2faac",
+      "title": "Data Scientist (Databricks / Pyspark)",
+      "company": "Alten Maroc",
+      "city": "Fes",
       "contract": "CDI",
       "experience": "0",
       "remote": "Unknown",
-      "category": "Comptabilite",
+      "category": "Tech",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-agent-comptable-recrutement-atlas-online-casablanca-188404.html",
-      "sourceId": "offre-emploi-agent-comptable-recrutement-atlas-online-casablanca-188404.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-data-scientist-databricks-pyspark-recrutement-alten-maroc-fes-189048.html",
+      "sourceId": "offre-emploi-data-scientist-databricks-pyspark-recrutement-alten-maroc-fes-189048.html",
       "tags": [
         "rekrute",
-        "atlas online",
-        "casablanca",
-        "comptabilite"
+        "alten maroc",
+        "fes",
+        "tech"
       ],
-      "ourSnippet": "Poste de Agent Comptable a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Data Scientist (Databricks / Pyspark) a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -294,13 +721,13 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "agent comptable|atlas online|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "data scientist databricks pyspark|alten maroc|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "99dc3f054fc36558",
-      "title": "Responsable Technique (H/F)",
-      "company": "Centrale Danone",
+      "id": "a50dc85c74e4dc68",
+      "title": "Manager H/F",
+      "company": "Mcdonalds Maroc",
       "city": "Meknes",
       "contract": "CDI",
       "experience": "0",
@@ -308,15 +735,15 @@
       "category": "General",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-technique-hf-recrutement-centrale-danone-meknes-189021.html",
-      "sourceId": "offre-emploi-responsable-technique-hf-recrutement-centrale-danone-meknes-189021.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-manager-hf-recrutement-mcdonalds-maroc-meknes-189047.html",
+      "sourceId": "offre-emploi-manager-hf-recrutement-mcdonalds-maroc-meknes-189047.html",
       "tags": [
         "rekrute",
-        "centrale danone",
+        "mcdonalds maroc",
         "meknes",
         "general"
       ],
-      "ourSnippet": "Poste de Responsable Technique (H/F) a Meknes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Manager H/F a Meknes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -327,46 +754,13 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "responsable technique hf|centrale danone|meknes",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "manager hf|mcdonalds maroc|meknes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "7453e3854460ee65",
-      "title": "Agent Administratif Khemissat",
-      "company": "Confidentiel",
-      "city": "Khémisset",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-agent-administratif-khemissat-recrutement-confidentiel-khemisset-189020.html",
-      "sourceId": "offre-emploi-agent-administratif-khemissat-recrutement-confidentiel-khemisset-189020.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "khemisset",
-        "general"
-      ],
-      "ourSnippet": "Poste de Agent Administratif Khemissat a Khémisset. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "agent administratif khemissat|confidentiel|khemisset",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "cb13b5592903f5eb",
-      "title": "Responsable Technique Et Production",
-      "company": "Confidentiel",
+      "id": "c3744d101259708c",
+      "title": "Application Support Specialist",
+      "company": "Societe Generale Gsc",
       "city": "Casablanca",
       "contract": "CDI",
       "experience": "0",
@@ -374,15 +768,15 @@
       "category": "General",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-technique-et-production-recrutement-confidentiel-casablanca-189019.html",
-      "sourceId": "offre-emploi-responsable-technique-et-production-recrutement-confidentiel-casablanca-189019.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-application-support-specialist-recrutement-societe-generale-gsc-casablanca-187876.html",
+      "sourceId": "offre-emploi-application-support-specialist-recrutement-societe-generale-gsc-casablanca-187876.html",
       "tags": [
         "rekrute",
-        "confidentiel",
+        "societe generale gsc",
         "casablanca",
         "general"
       ],
-      "ourSnippet": "Poste de Responsable Technique Et Production a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Application Support Specialist a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -393,13 +787,46 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "responsable technique et production|confidentiel|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "application support specialist|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "083f7c37aa40b88a",
-      "title": "Conseillers Commerciaux en Assurance (H/F)",
-      "company": "Heomi",
+      "id": "4e21bebe3060576d",
+      "title": "EMEA Operations IT Transformation Senior Analyst",
+      "company": "Societe Generale Gsc",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-emea-operations-it-transformation-senior-analyst-recrutement-societe-generale-gsc-casablanca-187879.html",
+      "sourceId": "offre-emploi-emea-operations-it-transformation-senior-analyst-recrutement-societe-generale-gsc-casablanca-187879.html",
+      "tags": [
+        "rekrute",
+        "societe generale gsc",
+        "casablanca",
+        "tech"
+      ],
+      "ourSnippet": "Poste de EMEA Operations IT Transformation Senior Analyst a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "emea operations it transformation senior analyst|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "141cf6884ef1776c",
+      "title": "Algo Developer",
+      "company": "Societe Generale Gsc",
       "city": "Casablanca",
       "contract": "CDI",
       "experience": "0",
@@ -407,15 +834,15 @@
       "category": "General",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillers-commerciaux-en-assurance-hf-recrutement-heomi-casablanca-188296.html",
-      "sourceId": "offre-emploi-conseillers-commerciaux-en-assurance-hf-recrutement-heomi-casablanca-188296.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-algo-developer-recrutement-societe-generale-gsc-casablanca-187881.html",
+      "sourceId": "offre-emploi-algo-developer-recrutement-societe-generale-gsc-casablanca-187881.html",
       "tags": [
         "rekrute",
-        "heomi",
+        "societe generale gsc",
         "casablanca",
         "general"
       ],
-      "ourSnippet": "Poste de Conseillers Commerciaux en Assurance (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Algo Developer a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -426,29 +853,456 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "conseillers commerciaux en assurance hf|heomi|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "algo developer|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "91e2fb7cb2d92a0f",
-      "title": "Commercial (H/F)",
-      "company": "Devink",
+      "id": "bcfb127a5272b130",
+      "title": "Sales Admin Assistant",
+      "company": "Societe Generale Gsc",
       "city": "Casablanca",
       "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-sales-admin-assistant-recrutement-societe-generale-gsc-casablanca-187886.html",
+      "sourceId": "offre-emploi-sales-admin-assistant-recrutement-societe-generale-gsc-casablanca-187886.html",
+      "tags": [
+        "rekrute",
+        "societe generale gsc",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Sales Admin Assistant a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "sales admin assistant|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "81fc7e2186995b33",
+      "title": "Execution / Order-Handling Analyst",
+      "company": "Societe Generale Gsc",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-execution-order-handling-analyst-recrutement-societe-generale-gsc-casablanca-187883.html",
+      "sourceId": "offre-emploi-execution-order-handling-analyst-recrutement-societe-generale-gsc-casablanca-187883.html",
+      "tags": [
+        "rekrute",
+        "societe generale gsc",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Execution / Order-Handling Analyst a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "execution order-handling analyst|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "4e4a00436688de36",
+      "title": "Quand Analyst",
+      "company": "Societe Generale Gsc",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-quand-analyst-recrutement-societe-generale-gsc-casablanca-187888.html",
+      "sourceId": "offre-emploi-quand-analyst-recrutement-societe-generale-gsc-casablanca-187888.html",
+      "tags": [
+        "rekrute",
+        "societe generale gsc",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Quand Analyst a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "quand analyst|societe generale gsc|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "369874a099c0009b",
+      "title": "Ingénieur d'études en Ouvrages d'Art",
+      "company": "Novec Sale",
+      "city": "Salé, Technopolis",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-detudes-en-ouvrages-dart-recrutement-novec-sale-technopolis-189046.html",
+      "sourceId": "offre-emploi-ingenieur-detudes-en-ouvrages-dart-recrutement-novec-sale-technopolis-189046.html",
+      "tags": [
+        "rekrute",
+        "novec sale",
+        "sale technopolis",
+        "general"
+      ],
+      "ourSnippet": "Poste de Ingénieur d'études en Ouvrages d'Art a Salé, Technopolis. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur detudes en ouvrages dart|novec sale|sale technopolis",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "5654cf1804c9e720",
+      "title": "Acheteur (Salé Technopolis)",
+      "company": "Axa Services Maroc",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-acheteur-sale-technopolis-recrutement-axa-services-maroc-rabat-189045.html",
+      "sourceId": "offre-emploi-acheteur-sale-technopolis-recrutement-axa-services-maroc-rabat-189045.html",
+      "tags": [
+        "rekrute",
+        "axa services maroc",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Acheteur (Salé Technopolis) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "acheteur sale technopolis|axa services maroc|rabat",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "ef8d10a4459e8cee",
+      "title": "Chargé de Recouvrement (H/F)",
+      "company": "Maroc Climate And Security Mcs Carrier",
+      "city": "Casablanca",
+      "contract": "CDD",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-recouvrement-hf-recrutement-maroc-climate-and-security-mcs---carrier-casablanca-170378.html",
+      "sourceId": "offre-emploi-charge-de-recouvrement-hf-recrutement-maroc-climate-and-security-mcs---carrier-casablanca-170378.html",
+      "tags": [
+        "rekrute",
+        "maroc climate and security mcs carrier",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé de Recouvrement (H/F) a Casablanca. Contrat CDD. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de recouvrement hf|maroc climate and security mcs carrier|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "10875b68342a539a",
+      "title": "Chef d'Agence (H/F) | Rejoignez un réseau en pleine croissance",
+      "company": "Fondation Arrawaj Rabat Sale Temara",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-dagence-hf-rejoignez-un-reseau-en-pleine-croissance-recrutement-fondation-arrawaj-rabat-sale-temara-skhirat-189044.html",
+      "sourceId": "offre-emploi-chef-dagence-hf-rejoignez-un-reseau-en-pleine-croissance-recrutement-fondation-arrawaj-rabat-sale-temara-skhirat-189044.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj rabat sale temara",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chef d'Agence (H/F) | Rejoignez un réseau en pleine croissance a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chef dagence hf rejoignez un reseau en pleine croissance|fondation arrawaj rabat sale temara|rabat",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "ea13e31aada96e63",
+      "title": "Graphiste / Designeur Packaging Imprimerie",
+      "company": "Weprint",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-graphiste-designeur-packaging-imprimerie-recrutement-weprint-casablanca-189043.html",
+      "sourceId": "offre-emploi-graphiste-designeur-packaging-imprimerie-recrutement-weprint-casablanca-189043.html",
+      "tags": [
+        "rekrute",
+        "weprint",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Graphiste / Designeur Packaging Imprimerie a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "graphiste designeur packaging imprimerie|weprint|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "343b4e73cfd19bb7",
+      "title": "Téléprospection téléphonique en B to B junior",
+      "company": "Od Services Sidi Maarouf",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-teleprospection-telephonique-en-b-to-b-junior-recrutement-od-services-sidi-maarouf-casablanca-187353.html",
+      "sourceId": "offre-emploi-teleprospection-telephonique-en-b-to-b-junior-recrutement-od-services-sidi-maarouf-casablanca-187353.html",
+      "tags": [
+        "rekrute",
+        "od services sidi maarouf",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Téléprospection téléphonique en B to B junior a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "teleprospection telephonique en b to b junior|od services sidi maarouf|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "79964f36812f3173",
+      "title": "1",
+      "company": "Manpower Agences",
+      "city": "Casablanca",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-1-recrutement-manpower-agences-casablanca-189042.html",
+      "sourceId": "offre-emploi-1-recrutement-manpower-agences-casablanca-189042.html",
+      "tags": [
+        "rekrute",
+        "manpower agences",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de 1 a Casablanca. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "1|manpower agences|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "d770e628315229c2",
+      "title": "Projeteurs",
+      "company": "Somagec",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-projeteurs-recrutement-somagec-casablanca-189041.html",
+      "sourceId": "offre-emploi-projeteurs-recrutement-somagec-casablanca-189041.html",
+      "tags": [
+        "rekrute",
+        "somagec",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Projeteurs a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "projeteurs|somagec|casablanca",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "5bd56da75c2d41e1",
+      "title": "Formateur sénior",
+      "company": "Fondation Arrawaj",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-formateur-senior-recrutement-fondation-arrawaj-rabat-188031.html",
+      "sourceId": "offre-emploi-formateur-senior-recrutement-fondation-arrawaj-rabat-188031.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Formateur sénior a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "formateur senior|fondation arrawaj|rabat",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "b84e9f74b064f13c",
+      "title": "Directeur de Restaurant H/F",
+      "company": "Mcdonalds Maroc Tout Le",
+      "city": "Tout le Maroc",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-11-27T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-directeur-de-restaurant-hf-recrutement-mcdonalds-maroc-tout-le-maroc-187709.html",
+      "sourceId": "offre-emploi-directeur-de-restaurant-hf-recrutement-mcdonalds-maroc-tout-le-maroc-187709.html",
+      "tags": [
+        "rekrute",
+        "mcdonalds maroc tout le",
+        "tout le maroc",
+        "general"
+      ],
+      "ourSnippet": "Poste de Directeur de Restaurant H/F a Tout le Maroc. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "directeur de restaurant hf|mcdonalds maroc tout le|tout le maroc",
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "7812269cf9a944cd",
+      "title": "Conseiller Commercial (H/F) | Secteur immobilier",
+      "company": "Manpower Agences",
+      "city": "Laayoune",
       "experience": "1-3",
       "remote": "Unknown",
       "category": "Vente",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-commercial-hf-recrutement-devink-casablanca-189018.html",
-      "sourceId": "offre-emploi-commercial-hf-recrutement-devink-casablanca-189018.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-commercial-hf-secteur-immobilier-recrutement-manpower-agences-laayoune-189040.html",
+      "sourceId": "offre-emploi-conseiller-commercial-hf-secteur-immobilier-recrutement-manpower-agences-laayoune-189040.html",
       "tags": [
         "rekrute",
-        "devink",
-        "casablanca",
+        "manpower agences",
+        "laayoune",
         "vente"
       ],
-      "ourSnippet": "Poste de Commercial (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Conseiller Commercial (H/F) | Secteur immobilier a Laayoune. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -459,751 +1313,29 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "commercial hf|devink|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "conseiller commercial hf secteur immobilier|manpower agences|laayoune",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "ace8734f02f8ef4f",
-      "title": "Stagiaire PFE : Finance / Contrôle de gestion (H/F)",
-      "company": "Cgi Technologies Et Solutions Maroc",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Comptabilite",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-pfe-finance-controle-de-gestion-hf-recrutement-cgi-technologies-et-solutions-maroc-casablanca-189017.html",
-      "sourceId": "offre-emploi-stagiaire-pfe-finance-controle-de-gestion-hf-recrutement-cgi-technologies-et-solutions-maroc-casablanca-189017.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "cgi technologies et solutions maroc",
-        "casablanca",
-        "comptabilite"
-      ],
-      "ourSnippet": "Poste de Stagiaire PFE : Finance / Contrôle de gestion (H/F) a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stagiaire pfe finance controle de gestion hf|cgi technologies et solutions maroc|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "84608d1efa0df910",
-      "title": "Stagiaire PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F)",
-      "company": "Cgi Technologies Et Solutions Maroc",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-pfe-infrastructure-it-cloud-transformation-digitale-hf-recrutement-cgi-technologies-et-solutions-maroc-casablanca-189016.html",
-      "sourceId": "offre-emploi-stagiaire-pfe-infrastructure-it-cloud-transformation-digitale-hf-recrutement-cgi-technologies-et-solutions-maroc-casablanca-189016.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "cgi technologies et solutions maroc",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Stagiaire PFE – Infrastructure IT, Cloud & Transformation Digitale (H/F) a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stagiaire pfe infrastructure it cloud transformation digitale hf|cgi technologies et solutions maroc|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "d3deaeb3e114550c",
-      "title": "Credit Analyst",
-      "company": "Manpower Agences",
-      "city": "Casablanca",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-credit-analyst-recrutement-manpower-agences-casablanca-189015.html",
-      "sourceId": "offre-emploi-credit-analyst-recrutement-manpower-agences-casablanca-189015.html",
-      "tags": [
-        "rekrute",
-        "manpower agences",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Credit Analyst a Casablanca. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "credit analyst|manpower agences|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "56b1335ad0fafb43",
-      "title": "Chargé(e) Achats Junior (H/F)",
-      "company": "Orh Assessment",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chargee-achats-junior-hf-recrutement-orh-assessment-casablanca-189014.html",
-      "sourceId": "offre-emploi-chargee-achats-junior-hf-recrutement-orh-assessment-casablanca-189014.html",
-      "tags": [
-        "rekrute",
-        "orh assessment",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chargé(e) Achats Junior (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chargee achats junior hf|orh assessment|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "9700d1d0b3c3b4f6",
-      "title": "Assistante Administrative (Intérim)",
-      "company": "Manpower Agences",
-      "city": "Casablanca",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-assistante-administrative-interim-recrutement-manpower-agences-casablanca-189013.html",
-      "sourceId": "offre-emploi-assistante-administrative-interim-recrutement-manpower-agences-casablanca-189013.html",
-      "tags": [
-        "rekrute",
-        "manpower agences",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Assistante Administrative (Intérim) a Casablanca. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "assistante administrative interim|manpower agences|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "0ea3cf048e9419da",
-      "title": "Rabat – commerciaux en assurance santé | CDI – nouveau projet",
-      "company": "Adm Value",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Sante",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-rabat-commerciaux-en-assurance-sante-cdi-nouveau-projet-recrutement-adm-value-rabat-189012.html",
-      "sourceId": "offre-emploi-rabat-commerciaux-en-assurance-sante-cdi-nouveau-projet-recrutement-adm-value-rabat-189012.html",
-      "tags": [
-        "rekrute",
-        "adm value",
-        "rabat",
-        "sante"
-      ],
-      "ourSnippet": "Poste de Rabat – commerciaux en assurance santé | CDI – nouveau projet a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "rabat commerciaux en assurance sante cdi nouveau projet|adm value|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "5ab645f414b51504",
-      "title": "Conseiller Client (F/H) - Service Client Francophone- Agadir",
-      "company": "Concentrix",
-      "city": "Agadir",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Relation client",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-client-fh---service-client-francophone--agadir-recrutement-concentrix-agadir-189011.html",
-      "sourceId": "offre-emploi-conseiller-client-fh---service-client-francophone--agadir-recrutement-concentrix-agadir-189011.html",
-      "tags": [
-        "rekrute",
-        "concentrix",
-        "agadir",
-        "relation client"
-      ],
-      "ourSnippet": "Poste de Conseiller Client (F/H) - Service Client Francophone- Agadir a Agadir. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseiller client fh - service client francophone- agadir|concentrix|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "92ff98d56fedc1d9",
-      "title": "Consultant Senior ITSM – BMC Helix (H/F)",
-      "company": "Cgi Technologies Et Solutions Maroc",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-consultant-senior-itsm-bmc-helix-hf-recrutement-cgi-technologies-et-solutions-maroc-casablancarabatfes-189010.html",
-      "sourceId": "offre-emploi-consultant-senior-itsm-bmc-helix-hf-recrutement-cgi-technologies-et-solutions-maroc-casablancarabatfes-189010.html",
-      "tags": [
-        "rekrute",
-        "cgi technologies et solutions maroc",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Consultant Senior ITSM – BMC Helix (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "consultant senior itsm bmc helix hf|cgi technologies et solutions maroc|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "ee4b978408b049d5",
-      "title": "Conseillers Clientèle Francophones (H/F) – Temps Partiel - Agadir _",
-      "company": "Concentrix",
-      "city": "Agadir",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillers-clientele-francophones-hf-temps-partiel---agadir-_-recrutement-concentrix-agadir-188587.html",
-      "sourceId": "offre-emploi-conseillers-clientele-francophones-hf-temps-partiel---agadir-_-recrutement-concentrix-agadir-188587.html",
-      "tags": [
-        "rekrute",
-        "concentrix",
-        "agadir",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseillers Clientèle Francophones (H/F) – Temps Partiel - Agadir _ a Agadir. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseillers clientele francophones hf temps partiel - agadir|concentrix|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "af2b498a21aa04b7",
-      "title": "Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais",
-      "company": "Concentrix",
-      "city": "Agadir",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-client-fh---assistance-technique-marche-canadien--francais-anglais-recrutement-concentrix-agadir-187404.html",
-      "sourceId": "offre-emploi-conseiller-client-fh---assistance-technique-marche-canadien--francais-anglais-recrutement-concentrix-agadir-187404.html",
-      "tags": [
-        "rekrute",
-        "concentrix",
-        "agadir",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais a Agadir. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseiller client fh - assistance technique marche canadien- francais anglais|concentrix|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "6216d38da20febfe",
-      "title": "Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais",
-      "company": "Concentrix",
-      "city": "Agadir",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-client-fh---assistance-technique---agadir---francais-anglais-recrutement-concentrix-agadir-187259.html",
-      "sourceId": "offre-emploi-conseiller-client-fh---assistance-technique---agadir---francais-anglais-recrutement-concentrix-agadir-187259.html",
-      "tags": [
-        "rekrute",
-        "concentrix",
-        "agadir",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais a Agadir. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseiller client fh - assistance technique - agadir - francais anglais|concentrix|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "6b7ea893ff165505",
-      "title": "Ingénieur Senior Active Directory & Microsoft 365 (H/F)",
-      "company": "Cgi Technologies Et Solutions Maroc",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-senior-active-directory-microsoft-365-hf-recrutement-cgi-technologies-et-solutions-maroc-casablancarabatfes-189009.html",
-      "sourceId": "offre-emploi-ingenieur-senior-active-directory-microsoft-365-hf-recrutement-cgi-technologies-et-solutions-maroc-casablancarabatfes-189009.html",
-      "tags": [
-        "rekrute",
-        "cgi technologies et solutions maroc",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Ingénieur Senior Active Directory & Microsoft 365 (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieur senior active directory microsoft 365 hf|cgi technologies et solutions maroc|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "2c7e78e7c2935ba3",
-      "title": "Ingénieur Exploitation Réseau Senior – NOC (H/F)",
-      "company": "Cgi Technologies Et Solutions Maroc",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-exploitation-reseau-senior-noc-hf-recrutement-cgi-technologies-et-solutions-maroc-casablancarabatfes-189008.html",
-      "sourceId": "offre-emploi-ingenieur-exploitation-reseau-senior-noc-hf-recrutement-cgi-technologies-et-solutions-maroc-casablancarabatfes-189008.html",
-      "tags": [
-        "rekrute",
-        "cgi technologies et solutions maroc",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Ingénieur Exploitation Réseau Senior – NOC (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieur exploitation reseau senior noc hf|cgi technologies et solutions maroc|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "a1fce646e0681554",
-      "title": "Assistant Chef de Projet Supply Chain",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Logistique",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-assistant-chef-de-projet-supply-chain-recrutement-alten-maroc-rabat-189007.html",
-      "sourceId": "offre-emploi-assistant-chef-de-projet-supply-chain-recrutement-alten-maroc-rabat-189007.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "logistique"
-      ],
-      "ourSnippet": "Poste de Assistant Chef de Projet Supply Chain a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "assistant chef de projet supply chain|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "75839809420ae315",
-      "title": "Développeur API & Data Pipelines – GCP",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-developpeur-api-data-pipelines-gcp-recrutement-alten-maroc-rabat-189006.html",
-      "sourceId": "offre-emploi-developpeur-api-data-pipelines-gcp-recrutement-alten-maroc-rabat-189006.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Développeur API & Data Pipelines – GCP a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "developpeur api data pipelines gcp|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "a2617cc9ae5b7d9e",
-      "title": "Product owner AI",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-product-owner-ai-recrutement-alten-maroc-rabat-189004.html",
-      "sourceId": "offre-emploi-product-owner-ai-recrutement-alten-maroc-rabat-189004.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Product owner AI a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "product owner ai|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "aa6c77f6a6ddf904",
-      "title": "Pilote planning",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-pilote-planning-recrutement-alten-maroc-rabat-189005.html",
-      "sourceId": "offre-emploi-pilote-planning-recrutement-alten-maroc-rabat-189005.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Pilote planning a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "pilote planning|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "42513b26f3f64824",
-      "title": "Data scientist",
-      "company": "Alten Maroc",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-data-scientist-recrutement-alten-maroc-casablanca-189003.html",
-      "sourceId": "offre-emploi-data-scientist-recrutement-alten-maroc-casablanca-189003.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Data scientist a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "data scientist|alten maroc|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "bceca5bbc90a6515",
-      "title": "Développement Back-End Java / Kafka Expérimenté",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-developpement-back-end-java-kafka-experimente-recrutement-alten-maroc-rabat-189001.html",
-      "sourceId": "offre-emploi-developpement-back-end-java-kafka-experimente-recrutement-alten-maroc-rabat-189001.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Développement Back-End Java / Kafka Expérimenté a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "developpement back-end java kafka experimente|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "139332cbc9521e63",
-      "title": "Développeur Front-End Sénior",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-developpeur-front-end-senior-recrutement-alten-maroc-rabat-189002.html",
-      "sourceId": "offre-emploi-developpeur-front-end-senior-recrutement-alten-maroc-rabat-189002.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Développeur Front-End Sénior a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "developpeur front-end senior|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "2989c17179453704",
-      "title": "Développeur(euse) Back-End Java / Reactive Spring Sénior",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-developpeureuse-back-end-java-reactive-spring-senior-recrutement-alten-maroc-rabat-189000.html",
-      "sourceId": "offre-emploi-developpeureuse-back-end-java-reactive-spring-senior-recrutement-alten-maroc-rabat-189000.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Développeur(euse) Back-End Java / Reactive Spring Sénior a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "developpeureuse back-end java reactive spring senior|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "d0fbc233f2125b2f",
-      "title": "Factory System Architect",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-factory-system-architect-recrutement-alten-maroc-rabat-188999.html",
-      "sourceId": "offre-emploi-factory-system-architect-recrutement-alten-maroc-rabat-188999.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Factory System Architect a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "factory system architect|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "1285aae73ae370fa",
-      "title": "Embedded Subsystem Designer",
-      "company": "Alten Maroc",
-      "city": "Rabat",
+      "id": "f50451494a868ecb",
+      "title": "Chargé(e) de Merchandising et de Visuel",
+      "company": "Kitea Group",
+      "city": "Kenitra",
       "contract": "CDI",
       "experience": "3-5",
       "remote": "Unknown",
       "category": "General",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-embedded-subsystem-designer-recrutement-alten-maroc-rabat-188996.html",
-      "sourceId": "offre-emploi-embedded-subsystem-designer-recrutement-alten-maroc-rabat-188996.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chargee-de-merchandising-et-de-visuel-recrutement-kitea-group-kenitra-188818.html",
+      "sourceId": "offre-emploi-chargee-de-merchandising-et-de-visuel-recrutement-kitea-group-kenitra-188818.html",
       "tags": [
         "rekrute",
-        "alten maroc",
-        "rabat",
+        "kitea group",
+        "kenitra",
         "general"
       ],
-      "ourSnippet": "Poste de Embedded Subsystem Designer a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Chargé(e) de Merchandising et de Visuel a Kenitra. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -1214,62 +1346,29 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "embedded subsystem designer|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "chargee de merchandising et de visuel|kitea group|kenitra",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "154f411f6b257007",
-      "title": "QA Automation Fullstack Expérimenté",
-      "company": "Alten Maroc",
-      "city": "Rabat",
+      "id": "d00d4c1fbb446fdd",
+      "title": "Intervenant Informatique Fes (H/F)",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Fes",
       "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-qa-automation-fullstack-experimente-recrutement-alten-maroc-rabat-188997.html",
-      "sourceId": "offre-emploi-qa-automation-fullstack-experimente-recrutement-alten-maroc-rabat-188997.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de QA Automation Fullstack Expérimenté a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "qa automation fullstack experimente|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "9fca9084c3cdf081",
-      "title": "Wireless Connectivity Architect",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
+      "experience": "1-3",
       "remote": "Unknown",
       "category": "Tech",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-wireless-connectivity-architect-recrutement-alten-maroc-rabat-188998.html",
-      "sourceId": "offre-emploi-wireless-connectivity-architect-recrutement-alten-maroc-rabat-188998.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-intervenant-informatique-fes-hf-recrutement-groupe-labelvie---carrefour-fes-189039.html",
+      "sourceId": "offre-emploi-intervenant-informatique-fes-hf-recrutement-groupe-labelvie---carrefour-fes-189039.html",
       "tags": [
         "rekrute",
-        "alten maroc",
-        "rabat",
+        "groupe labelvie carrefour",
+        "fes",
         "tech"
       ],
-      "ourSnippet": "Poste de Wireless Connectivity Architect a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Intervenant Informatique Fes (H/F) a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -1280,95 +1379,29 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "wireless connectivity architect|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "intervenant informatique fes hf|groupe labelvie carrefour|fes",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "697458f894605e2b",
-      "title": "Expertise Flux Dev Nifi Séni",
-      "company": "Alten Maroc",
+      "id": "a3fd23f17cea9285",
+      "title": "Intervenant Informatique Rabat (H/F)",
+      "company": "Groupe Labelvie Carrefour",
       "city": "Rabat",
       "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-expertise-flux-dev-nifi-seni-recrutement-alten-maroc-rabat-188995.html",
-      "sourceId": "offre-emploi-expertise-flux-dev-nifi-seni-recrutement-alten-maroc-rabat-188995.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Expertise Flux Dev Nifi Séni a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "expertise flux dev nifi seni|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "ce53982151311e94",
-      "title": "Cloud engineering Landing Zone Network Expérimenté",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-cloud-engineering-landing-zone-network-experimente-recrutement-alten-maroc-rabat-188994.html",
-      "sourceId": "offre-emploi-cloud-engineering-landing-zone-network-experimente-recrutement-alten-maroc-rabat-188994.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Cloud engineering Landing Zone Network Expérimenté a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "cloud engineering landing zone network experimente|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "4fec17faae9f3d24",
-      "title": "Software Architect (Automotive Embedded System)",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
+      "experience": "1-3",
       "remote": "Unknown",
       "category": "Tech",
       "postedAt": "2026-11-27T00:00:00.000Z",
       "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-software-architect-automotive-embedded-system-recrutement-alten-maroc-rabat-188991.html",
-      "sourceId": "offre-emploi-software-architect-automotive-embedded-system-recrutement-alten-maroc-rabat-188991.html",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-intervenant-informatique-rabat-hf-recrutement-groupe-labelvie---carrefour-rabat-189036.html",
+      "sourceId": "offre-emploi-intervenant-informatique-rabat-hf-recrutement-groupe-labelvie---carrefour-rabat-189036.html",
       "tags": [
         "rekrute",
-        "alten maroc",
+        "groupe labelvie carrefour",
         "rabat",
         "tech"
       ],
-      "ourSnippet": "Poste de Software Architect (Automotive Embedded System) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "ourSnippet": "Poste de Intervenant Informatique Rabat (H/F) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
       "trust": {
         "level": "Verified",
         "score": 89,
@@ -1379,74 +1412,8 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "software architect automotive embedded system|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "da47cc6ee4bf1db3",
-      "title": "Senior Function Safety Designer",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-senior-function-safety-designer-recrutement-alten-maroc-rabat-188993.html",
-      "sourceId": "offre-emploi-senior-function-safety-designer-recrutement-alten-maroc-rabat-188993.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Senior Function Safety Designer a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "senior function safety designer|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "a98c380fac3d2214",
-      "title": "Ingénieur Validation projet (IVP)",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-validation-projet-ivp-recrutement-alten-maroc-rabat-188992.html",
-      "sourceId": "offre-emploi-ingenieur-validation-projet-ivp-recrutement-alten-maroc-rabat-188992.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Ingénieur Validation projet (IVP) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieur validation projet ivp|alten maroc|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "intervenant informatique rabat hf|groupe labelvie carrefour|rabat",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "e7126fa6ee50ce0d",
@@ -1480,7 +1447,7 @@
         ]
       },
       "dedupeKey": "technicien facilities electrotechnique el jadida talents partners|talents partners|el jadida",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "ec037e4548c9a91b",
@@ -1507,7 +1474,7 @@
         ]
       },
       "dedupeKey": "technicien facilities electrotechnique",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "705dfc0bb254d554",
@@ -1543,7 +1510,7 @@
         ]
       },
       "dedupeKey": "technicienne de laboratoire microbiologie casablanca humain hr|humain hr|casablanca",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "6354a3b4dda98737",
@@ -1571,7 +1538,7 @@
         ]
       },
       "dedupeKey": "technicienne de laboratoire microbiologie",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "f1a9b553bec6a5f3",
@@ -1604,7 +1571,7 @@
         ]
       },
       "dedupeKey": "technicien horticole agadir bet etude|bet etude|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "6d7f4d40fd6f2740",
@@ -1631,7 +1598,7 @@
         ]
       },
       "dedupeKey": "technicien horticole",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "cac74e816d1b32f1",
@@ -1665,7 +1632,7 @@
         ]
       },
       "dedupeKey": "technicien en genie civil agadir bet etude|bet etude|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "3354048fcbc8f03a",
@@ -1692,7 +1659,7 @@
         ]
       },
       "dedupeKey": "technicien en genie civil",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "281b95569b7ab988",
@@ -1726,7 +1693,7 @@
         ]
       },
       "dedupeKey": "gestionnaire sinistres maladie secteur assurance courtage rabat globe rh|globe rh|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "e418b3b5f1f49ef9",
@@ -1753,7 +1720,7 @@
         ]
       },
       "dedupeKey": "gestionnaire sinistres maladie secteur assurance courtage",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "71c9292ae40194b4",
@@ -1788,7 +1755,7 @@
         ]
       },
       "dedupeKey": "assistante de direction agadir bet etude|bet etude|agadir",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "6376ad6880030aa5",
@@ -1815,7 +1782,7 @@
         ]
       },
       "dedupeKey": "assistante de direction",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "2cee00e4b77821f6",
@@ -1848,7 +1815,7 @@
         ]
       },
       "dedupeKey": "mecanicien dequipement lourd tout le maroc express transco|express transco|tout le maroc",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "10eda4f619f398b2",
@@ -1875,28 +1842,27 @@
         ]
       },
       "dedupeKey": "mecanicien dequipement lourd",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
-      "id": "c8fcf169d23aafcd",
-      "title": "Chef de Partie Froid – Kénitra, BETA DOR",
-      "company": "BETA DOR",
-      "city": "Kenitra",
+      "id": "08ec06277720f862",
+      "title": "Dessinatrice bâtiment (H/F) – Had Soualem, Société",
+      "company": "Société",
+      "city": "Had Soualem",
       "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-11-24T20:16:56.000Z",
+      "category": "General",
+      "postedAt": "2026-11-24T17:50:09.000Z",
       "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/chef-de-partie-froid-kenitra-beta-dor",
-      "sourceId": "chef-de-partie-froid-kenitra-beta-dor",
+      "sourceUrl": "https://www.emplois.co/dessinatrice-batiment-h-f-had-soualem-societe",
+      "sourceId": "dessinatrice-batiment-h-f-had-soualem-societe",
       "tags": [
         "emploi-maroc",
         "rss",
-        "beta dor",
-        "chef partie",
-        "kenitra",
-        "tech"
+        "had soualem",
+        "societe",
+        "general"
       ],
-      "ourSnippet": "Poste de Chef de Partie Froid – Kénitra, BETA DOR a Kenitra. Consulte l'annonce et postule via la source (Emplois.co).",
+      "ourSnippet": "Poste de Dessinatrice bâtiment (H/F) – Had Soualem, Société a Had Soualem. Consulte l'annonce et postule via la source (Emplois.co).",
       "trust": {
         "level": "Verified",
         "score": 84,
@@ -1907,35 +1873,8 @@
           "Date publiee"
         ]
       },
-      "dedupeKey": "chef de partie froid kenitra beta dor|beta dor|kenitra",
-      "createdAt": "2026-11-27T14:58:10.806Z"
-    },
-    {
-      "id": "33b48523e125ec13",
-      "title": "Chef de Partie Froid",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-11-24T20:16:56.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/chef-de-partie-froid-kenitra-beta-dor",
-      "sourceId": "chef-de-partie-froid-kenitra-beta-dor",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chef de Partie Froid au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 64,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de partie froid",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "dedupeKey": "dessinatrice batiment hf had soualem societe|societe|had soualem",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "d87ca2b54fbfb43e",
@@ -1962,7 +1901,7 @@
         ]
       },
       "dedupeKey": "dessinatrice batiment hf",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "4f48b05259705fc2",
@@ -1989,7 +1928,7 @@
         ]
       },
       "dedupeKey": "receptionniste",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "06af1c3ee59a32fa",
@@ -2016,7 +1955,7 @@
         ]
       },
       "dedupeKey": "technicien electromecanicien",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "accb89d4254def6c",
@@ -2043,7 +1982,7 @@
         ]
       },
       "dedupeKey": "chauffeureuse de vehicules lourds",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "007d733e2043fc1b",
@@ -2070,7 +2009,7 @@
         ]
       },
       "dedupeKey": "commerciaux independants ambassadeurs et ambassadrices cosmeteva maroc",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "cacb1989c4788be0",
@@ -2097,7 +2036,7 @@
         ]
       },
       "dedupeKey": "acheteuse secteur industriel jf",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "5712fb6bd4f95287",
@@ -2130,7 +2069,7 @@
         ]
       },
       "dedupeKey": "offre de stage marketing digital content seo ai|content seo ai|marketing digital",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "d08c0c5170acc2c0",
@@ -2157,7 +2096,7 @@
         ]
       },
       "dedupeKey": "electromecanicien hf had soualem",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "7c344e24c4e576e4",
@@ -2184,7 +2123,7 @@
         ]
       },
       "dedupeKey": "technicien methodes emboutissage",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "0ef07235b0f5104a",
@@ -2214,7 +2153,34 @@
         ]
       },
       "dedupeKey": "consultante en recrutement fh 100 teletravail rabat|rabat",
-      "createdAt": "2026-11-27T14:58:10.806Z"
+      "createdAt": "2026-11-28T14:07:15.958Z"
+    },
+    {
+      "id": "6322ab8ffd83f006",
+      "title": "Magasinier(ère)",
+      "remote": "Unknown",
+      "category": "Logistique",
+      "postedAt": "2026-11-17T08:57:00.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/magasinierere-casablanca-intl-jobs",
+      "sourceId": "magasinierere-casablanca-intl-jobs",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "logistique"
+      ],
+      "ourSnippet": "Poste de Magasinier(ère) au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "magasinierere",
+      "createdAt": "2026-11-28T14:07:15.958Z"
     },
     {
       "id": "9f6900301d3fe921",
