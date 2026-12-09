@@ -1,7 +1,1391 @@
 {
-  "updatedAt": "2026-12-08T16:36:14.190Z",
-  "total": 79,
+  "updatedAt": "2026-12-09T18:52:45.503Z",
+  "total": 81,
   "jobs": [
+    {
+      "id": "ed5a4cf619811d15",
+      "title": "Agents Logistiques - Intérim",
+      "company": "Eni Group",
+      "city": "Bouznika",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Logistique",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-agents-logistiques---interim-recrutement-eni-group-bouznika-189476.html",
+      "sourceId": "offre-emploi-agents-logistiques---interim-recrutement-eni-group-bouznika-189476.html",
+      "tags": [
+        "rekrute",
+        "eni group",
+        "bouznika",
+        "logistique"
+      ],
+      "ourSnippet": "Poste de Agents Logistiques - Intérim a Bouznika. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "agents logistiques - interim|eni group|bouznika",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "7e0287cec60a9919",
+      "title": "Conseiller(ère) Client Bilingue FR / DUTCH - Jusqu'à 15000 Dhs",
+      "company": "Marketing Call Center",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "0",
+      "salary": "15000 Dh",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillerere-client-bilingue-fr-dutch---jusqua-15000-dhs-recrutement-marketing-call-center-rabat-189475.html",
+      "sourceId": "offre-emploi-conseillerere-client-bilingue-fr-dutch---jusqua-15000-dhs-recrutement-marketing-call-center-rabat-189475.html",
+      "tags": [
+        "rekrute",
+        "marketing call center",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Conseiller(ère) Client Bilingue FR / DUTCH - Jusqu'à 15000 Dhs a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "conseillerere client bilingue fr dutch - jusqua 15000 dhs|marketing call center|rabat",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "d620197e3e280cfb",
+      "title": "Stagiaire RH",
+      "company": "Smollan Morocco",
+      "city": "Casablanca",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-rh-recrutement-smollan-morocco-casablanca-189474.html",
+      "sourceId": "offre-emploi-stagiaire-rh-recrutement-smollan-morocco-casablanca-189474.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "smollan morocco",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stagiaire RH a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stagiaire rh|smollan morocco|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "747f9ec4476a83b4",
+      "title": "Chargé(e) RH & Administration- Intérim",
+      "company": "Eni Group",
+      "city": "Tanger",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chargee-rh-administration--interim-recrutement-eni-group-tanger-189473.html",
+      "sourceId": "offre-emploi-chargee-rh-administration--interim-recrutement-eni-group-tanger-189473.html",
+      "tags": [
+        "rekrute",
+        "eni group",
+        "tanger",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé(e) RH & Administration- Intérim a Tanger. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chargee rh administration- interim|eni group|tanger",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "2d033702f92a5f4a",
+      "title": "Ingénieur Automobile",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-automobile-recrutement-afd.tech-rabat-189472.html",
+      "sourceId": "offre-emploi-ingenieur-automobile-recrutement-afd.tech-rabat-189472.html",
+      "tags": [
+        "rekrute",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Ingénieur Automobile a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 79,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise absente",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur automobile|rabat",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "50302a391b8805ec",
+      "title": "Techniciens help desk turcophones - sala al jadida (H/F)",
+      "company": "Econocom Maroc Sala Al",
+      "city": "Sala Al Jadida",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-techniciens-help-desk-turcophones---sala-al-jadida-hf-recrutement-econocom-maroc-sala-al-jadida-189471.html",
+      "sourceId": "offre-emploi-techniciens-help-desk-turcophones---sala-al-jadida-hf-recrutement-econocom-maroc-sala-al-jadida-189471.html",
+      "tags": [
+        "rekrute",
+        "econocom maroc sala al",
+        "sala al jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Techniciens help desk turcophones - sala al jadida (H/F) a Sala Al Jadida. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "techniciens help desk turcophones - sala al jadida hf|econocom maroc sala al|sala al jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "6150ac8c42fbdd7b",
+      "title": "Payroll Analyst",
+      "company": "Telus Digital",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-payroll-analyst-recrutement-telus-digital-casablanca-189470.html",
+      "sourceId": "offre-emploi-payroll-analyst-recrutement-telus-digital-casablanca-189470.html",
+      "tags": [
+        "rekrute",
+        "telus digital",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Payroll Analyst a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "payroll analyst|telus digital|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "573044a1ee09ba1d",
+      "title": "HR COORDINATOR - Casablanca",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-hr-coordinator---casablanca-recrutement-groupe-labelvie---carrefour-casablanca-189469.html",
+      "sourceId": "offre-emploi-hr-coordinator---casablanca-recrutement-groupe-labelvie---carrefour-casablanca-189469.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de HR COORDINATOR - Casablanca a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "hr coordinator - casablanca|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "dc7293390ca1a6e6",
+      "title": "Junior Brand Manager",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-junior-brand-manager-recrutement-groupe-labelvie---carrefour-casablanca-189468.html",
+      "sourceId": "offre-emploi-junior-brand-manager-recrutement-groupe-labelvie---carrefour-casablanca-189468.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Junior Brand Manager a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "junior brand manager|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "e0e7c22b70bdffa9",
+      "title": "Gérant Taux",
+      "company": "Cdg Capital",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-gerant-taux-recrutement-cdg-capital-casablanca-189467.html",
+      "sourceId": "offre-emploi-gerant-taux-recrutement-cdg-capital-casablanca-189467.html",
+      "tags": [
+        "rekrute",
+        "cdg capital",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Gérant Taux a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "gerant taux|cdg capital|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "f3500c2cc0fca057",
+      "title": "Chargé d'achats Germano",
+      "company": "Akkodis Maroc",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-dachats-germano-recrutement-akkodis-maroc-tanger-189466.html",
+      "sourceId": "offre-emploi-charge-dachats-germano-recrutement-akkodis-maroc-tanger-189466.html",
+      "tags": [
+        "rekrute",
+        "akkodis maroc",
+        "tanger",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé d'achats Germano a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge dachats germano|akkodis maroc|tanger",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "0d87891250cffb2e",
+      "title": "Techniciens Mécanique Automobile",
+      "company": "Groupe Smeia",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-casablanca-189465.html",
+      "sourceId": "offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-casablanca-189465.html",
+      "tags": [
+        "rekrute",
+        "groupe smeia",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Techniciens Mécanique Automobile a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "techniciens mecanique automobile|groupe smeia|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "ccf3851483af2406",
+      "title": "Techniciens Mécanique Automobile",
+      "company": "Groupe Smeia",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-rabat-189464.html",
+      "sourceId": "offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-rabat-189464.html",
+      "tags": [
+        "rekrute",
+        "groupe smeia",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Techniciens Mécanique Automobile a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "techniciens mecanique automobile|groupe smeia|rabat",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "0bd86c16c0cfa4c7",
+      "title": "Techniciens Mécanique Automobile",
+      "company": "Groupe Smeia",
+      "city": "Fes",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-fes-189463.html",
+      "sourceId": "offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-fes-189463.html",
+      "tags": [
+        "rekrute",
+        "groupe smeia",
+        "fes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Techniciens Mécanique Automobile a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "techniciens mecanique automobile|groupe smeia|fes",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "f342234627023bd0",
+      "title": "Technico-Commercial(e) Industriel(le) – Secteur Automobile",
+      "company": "Eni Group",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-technico-commerciale-industrielle-secteur-automobile-recrutement-eni-group-tanger-189462.html",
+      "sourceId": "offre-emploi-technico-commerciale-industrielle-secteur-automobile-recrutement-eni-group-tanger-189462.html",
+      "tags": [
+        "rekrute",
+        "eni group",
+        "tanger",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Technico-Commercial(e) Industriel(le) – Secteur Automobile a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technico-commerciale industrielle secteur automobile|eni group|tanger",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "5fb604d9f8258057",
+      "title": "Techniciens Mécanique Automobile",
+      "company": "Groupe Smeia",
+      "city": "Marrakech",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-marrakech-189461.html",
+      "sourceId": "offre-emploi-techniciens-mecanique-automobile-recrutement-groupe-smeia-marrakech-189461.html",
+      "tags": [
+        "rekrute",
+        "groupe smeia",
+        "marrakech",
+        "general"
+      ],
+      "ourSnippet": "Poste de Techniciens Mécanique Automobile a Marrakech. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "techniciens mecanique automobile|groupe smeia|marrakech",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "2ddf49e1ff7de3a1",
+      "title": "Magasinier",
+      "company": "Groupe Smeia",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Logistique",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-magasinier-recrutement-groupe-smeia-casablanca-189460.html",
+      "sourceId": "offre-emploi-magasinier-recrutement-groupe-smeia-casablanca-189460.html",
+      "tags": [
+        "rekrute",
+        "groupe smeia",
+        "casablanca",
+        "logistique"
+      ],
+      "ourSnippet": "Poste de Magasinier a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "magasinier|groupe smeia|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "cf9a37b59b44d4d2",
+      "title": "HR Coordinator",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-hr-coordinator-recrutement-groupe-labelvie---carrefour-casablanca-189459.html",
+      "sourceId": "offre-emploi-hr-coordinator-recrutement-groupe-labelvie---carrefour-casablanca-189459.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de HR Coordinator a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "hr coordinator|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "96ec1cbad8f9af2c",
+      "title": "Responsable Commercial (H/F)",
+      "company": "Confidentiel",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-commercial-hf-recrutement-confidentiel-casablanca-189458.html",
+      "sourceId": "offre-emploi-responsable-commercial-hf-recrutement-confidentiel-casablanca-189458.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "casablanca",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Responsable Commercial (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable commercial hf|confidentiel|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "5bd56da75c2d41e1",
+      "title": "Formateur sénior",
+      "company": "Fondation Arrawaj",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-formateur-senior-recrutement-fondation-arrawaj-rabat-188031.html",
+      "sourceId": "offre-emploi-formateur-senior-recrutement-fondation-arrawaj-rabat-188031.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Formateur sénior a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "formateur senior|fondation arrawaj|rabat",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "d1eafa03878ae2f4",
+      "title": "Directeur Technique",
+      "company": "Confidentiel Tout Le",
+      "city": "Tout le Maroc",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-directeur-technique-recrutement-confidentiel-tout-le-maroc-189457.html",
+      "sourceId": "offre-emploi-directeur-technique-recrutement-confidentiel-tout-le-maroc-189457.html",
+      "tags": [
+        "rekrute",
+        "confidentiel tout le",
+        "tout le maroc",
+        "general"
+      ],
+      "ourSnippet": "Poste de Directeur Technique a Tout le Maroc. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "directeur technique|confidentiel tout le|tout le maroc",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "e8d8a6be49f9d464",
+      "title": "Aide-Gérant Station de Services",
+      "company": "Confidentiel",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-aide-gerant-station-de-services-recrutement-confidentiel-tanger-189456.html",
+      "sourceId": "offre-emploi-aide-gerant-station-de-services-recrutement-confidentiel-tanger-189456.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "tanger",
+        "general"
+      ],
+      "ourSnippet": "Poste de Aide-Gérant Station de Services a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "aide-gerant station de services|confidentiel|tanger",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "d053ce4c0ab4761e",
+      "title": "Délégué Régional (H/F)",
+      "company": "Confidentiel Beni",
+      "city": "Béni Mellal",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-delegue-regional-hf-recrutement-confidentiel-beni-mellal-189455.html",
+      "sourceId": "offre-emploi-delegue-regional-hf-recrutement-confidentiel-beni-mellal-189455.html",
+      "tags": [
+        "rekrute",
+        "confidentiel beni",
+        "beni mellal",
+        "general"
+      ],
+      "ourSnippet": "Poste de Délégué Régional (H/F) a Béni Mellal. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "delegue regional hf|confidentiel beni|beni mellal",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "ff114e7071ad92ed",
+      "title": "Négociateur immobilier | Sousse (Tunisie)",
+      "company": "Home In Tunisia",
+      "city": "Sousse",
+      "contract": "Freelance",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-negociateur-immobilier-recrutement-home-in-tunisia-sousse-189454.html",
+      "sourceId": "offre-emploi-negociateur-immobilier-recrutement-home-in-tunisia-sousse-189454.html",
+      "tags": [
+        "rekrute",
+        "home in tunisia",
+        "sousse",
+        "general"
+      ],
+      "ourSnippet": "Poste de Négociateur immobilier | Sousse (Tunisie) a Sousse. Contrat Freelance. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "negociateur immobilier sousse tunisie|home in tunisia|sousse",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "2c7951d4b8551531",
+      "title": "Hôtesses d'accueil - Clinique",
+      "company": "Akdital El",
+      "city": "El Jadida",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-hotesses-daccueil---clinique-recrutement-akdital-el-jadida-189453.html",
+      "sourceId": "offre-emploi-hotesses-daccueil---clinique-recrutement-akdital-el-jadida-189453.html",
+      "tags": [
+        "rekrute",
+        "akdital el",
+        "el jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Hôtesses d'accueil - Clinique a El Jadida. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "hotesses daccueil - clinique|akdital el|el jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "de55dba3521fdc1c",
+      "title": "Archiviste - Clinique",
+      "company": "Akdital El",
+      "city": "El Jadida",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-archiviste---clinique-recrutement-akdital-el-jadida-189452.html",
+      "sourceId": "offre-emploi-archiviste---clinique-recrutement-akdital-el-jadida-189452.html",
+      "tags": [
+        "rekrute",
+        "akdital el",
+        "el jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Archiviste - Clinique a El Jadida. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "archiviste - clinique|akdital el|el jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "5205e9bc9b953dfa",
+      "title": "Technicien En Génie Civil/ Matériaux De Construction (H/F)",
+      "company": "Domino Hr Morocco",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicien-en-genie-civil-materiaux-de-construction-hf-recrutement-domino-hr-morocco-casablanca-189451.html",
+      "sourceId": "offre-emploi-technicien-en-genie-civil-materiaux-de-construction-hf-recrutement-domino-hr-morocco-casablanca-189451.html",
+      "tags": [
+        "rekrute",
+        "domino hr morocco",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Technicien En Génie Civil/ Matériaux De Construction (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technicien en genie civil materiaux de construction hf|domino hr morocco|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "c6d766840d7647e0",
+      "title": "QA Automation Fullstack Expérimenté ( Playwright - Karate)",
+      "company": "Alten Maroc",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-qa-automation-fullstack-experimente-playwright---karate-recrutement-alten-maroc-rabat-189450.html",
+      "sourceId": "offre-emploi-qa-automation-fullstack-experimente-playwright---karate-recrutement-alten-maroc-rabat-189450.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de QA Automation Fullstack Expérimenté ( Playwright - Karate) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "qa automation fullstack experimente playwright - karate|alten maroc|rabat",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "30f4a99bad7a656c",
+      "title": "Comptable",
+      "company": "Bouderka",
+      "city": "Marrakech",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "Comptabilite",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-comptable-recrutement-bouderka-marrakech-189449.html",
+      "sourceId": "offre-emploi-comptable-recrutement-bouderka-marrakech-189449.html",
+      "tags": [
+        "rekrute",
+        "bouderka",
+        "marrakech",
+        "comptabilite"
+      ],
+      "ourSnippet": "Poste de Comptable a Marrakech. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "comptable|bouderka|marrakech",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "9ad8eec7932ebe8d",
+      "title": "Stage PFE- Direction Energie",
+      "company": "Novec Sala Al",
+      "city": "Sala al Jadida",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe--direction-energie-recrutement-novec-sala-al-jadida-178673.html",
+      "sourceId": "offre-emploi-stage-pfe--direction-energie-recrutement-novec-sala-al-jadida-178673.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "novec sala al",
+        "sala al jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stage PFE- Direction Energie a Sala al Jadida. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stage pfe- direction energie|novec sala al|sala al jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "f5aa86e1fa31ee9e",
+      "title": "Stage PFE - Direction Securite Et Prevention Des Risques",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe---direction-securite-et-prevention-des-risques-recrutement-groupe-labelvie---carrefour-casablanca-189448.html",
+      "sourceId": "offre-emploi-stage-pfe---direction-securite-et-prevention-des-risques-recrutement-groupe-labelvie---carrefour-casablanca-189448.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Stage PFE - Direction Securite Et Prevention Des Risques a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stage pfe - direction securite et prevention des risques|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "956ba6dfa26483e0",
+      "title": "Stage PFE- Direction Aménagement Urbain",
+      "company": "Novec Sala Al",
+      "city": "Sala al Jadida",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe--direction-amenagement-urbain-recrutement-novec-sala-al-jadida-178984.html",
+      "sourceId": "offre-emploi-stage-pfe--direction-amenagement-urbain-recrutement-novec-sala-al-jadida-178984.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "novec sala al",
+        "sala al jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stage PFE- Direction Aménagement Urbain a Sala al Jadida. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stage pfe- direction amenagement urbain|novec sala al|sala al jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "74020903560f2ea4",
+      "title": "Stage PFE- Direction Transport",
+      "company": "Novec Sala Al",
+      "city": "Sala al Jadida",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe--direction-transport-recrutement-novec-sala-al-jadida-178979.html",
+      "sourceId": "offre-emploi-stage-pfe--direction-transport-recrutement-novec-sala-al-jadida-178979.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "novec sala al",
+        "sala al jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stage PFE- Direction Transport a Sala al Jadida. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stage pfe- direction transport|novec sala al|sala al jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "e3b605434d766da0",
+      "title": "Stage PFE - Direction Formation",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Skhirat",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe---direction-formation-recrutement-groupe-labelvie---carrefour-skhirat-189447.html",
+      "sourceId": "offre-emploi-stage-pfe---direction-formation-recrutement-groupe-labelvie---carrefour-skhirat-189447.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "groupe labelvie carrefour",
+        "skhirat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stage PFE - Direction Formation a Skhirat. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stage pfe - direction formation|groupe labelvie carrefour|skhirat",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "566d5dbffc9b45b0",
+      "title": "Stage PFE- Direction Agriculture et Développement Rural",
+      "company": "Novec Sala Al",
+      "city": "Sala al Jadida",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe--direction-agriculture-et-developpement-rural-recrutement-novec-sala-al-jadida-178987.html",
+      "sourceId": "offre-emploi-stage-pfe--direction-agriculture-et-developpement-rural-recrutement-novec-sala-al-jadida-178987.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "novec sala al",
+        "sala al jadida",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stage PFE- Direction Agriculture et Développement Rural a Sala al Jadida. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stage pfe- direction agriculture et developpement rural|novec sala al|sala al jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "78622940a007bb89",
+      "title": "Chargé de portefeuille (H/F)",
+      "company": "Fondation Arrawaj Sidi",
+      "city": "Sidi Ifni",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-sidi-ifni-189446.html",
+      "sourceId": "offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-sidi-ifni-189446.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj sidi",
+        "sidi ifni",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé de portefeuille (H/F) a Sidi Ifni. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de portefeuille hf|fondation arrawaj sidi|sidi ifni",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "e197ebec4c802af0",
+      "title": "Chargé de portefeuille (H/F)",
+      "company": "Fondation Arrawaj",
+      "city": "OUALIDIYA",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-oualidiya-189445.html",
+      "sourceId": "offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-oualidiya-189445.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj",
+        "oualidiya",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé de portefeuille (H/F) a OUALIDIYA. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de portefeuille hf|fondation arrawaj|oualidiya",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "cba7ecc28a2a8cc6",
+      "title": "Chargé de portefeuille (H/F)",
+      "company": "Fondation Arrawaj Ain",
+      "city": "Ain Atiq",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-ain-atiq-189444.html",
+      "sourceId": "offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-ain-atiq-189444.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj ain",
+        "ain atiq",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé de portefeuille (H/F) a Ain Atiq. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de portefeuille hf|fondation arrawaj ain|ain atiq",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "92a8a1a561c2a94e",
+      "title": "Chargé de portefeuille (H/F)",
+      "company": "Fondation Arrawaj",
+      "city": "DRIOUECH",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-driouech-189443.html",
+      "sourceId": "offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-driouech-189443.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj",
+        "driouech",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé de portefeuille (H/F) a DRIOUECH. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de portefeuille hf|fondation arrawaj|driouech",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "856bbc2eb2e46c10",
+      "title": "Chargé de portefeuille (H/F)",
+      "company": "Fondation Arrawaj",
+      "city": "TAHANAOUT",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-tahanaout-189442.html",
+      "sourceId": "offre-emploi-charge-de-portefeuille-hf-recrutement-fondation-arrawaj-tahanaout-189442.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj",
+        "tahanaout",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé de portefeuille (H/F) a TAHANAOUT. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de portefeuille hf|fondation arrawaj|tahanaout",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "1382a81b5cd666ae",
+      "title": "Déclarant en douane – El Jadida, Talents partners",
+      "company": "Talents partners",
+      "city": "El Jadida",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-08T17:46:40.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/declarant-en-douane-el-jadida-talents-partners",
+      "sourceId": "declarant-en-douane-el-jadida-talents-partners",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "declarant douane",
+        "el jadida",
+        "talents partners",
+        "general"
+      ],
+      "ourSnippet": "Poste de Déclarant en douane – El Jadida, Talents partners a El Jadida. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "declarant en douane el jadida talents partners|talents partners|el jadida",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
+    {
+      "id": "e6d7703b67124e29",
+      "title": "Déclarant en douane",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-08T17:46:40.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/declarant-en-douane-el-jadida-talents-partners",
+      "sourceId": "declarant-en-douane-el-jadida-talents-partners",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "general"
+      ],
+      "ourSnippet": "Poste de Déclarant en douane au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "declarant en douane",
+      "createdAt": "2026-12-09T18:52:45.503Z"
+    },
     {
       "id": "6c68bdb021b470f6",
       "title": "Cuisiniers, Aide Cuisiniers, Femmes de ménage, Serveurs et jardiniers – Essaouira, Auberge Maison Eddihi à Essaouira",
@@ -36,7 +1420,7 @@
         ]
       },
       "dedupeKey": "cuisiniers aide cuisiniers femmes de menage serveurs et jardiniers essaouira auberge maison eddihi a essaouira|auberge maison eddihi a essaouira|essaouira",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "8650dfc250d1b55c",
@@ -63,7 +1447,7 @@
         ]
       },
       "dedupeKey": "cuisiniers aide cuisiniers femmes de menage serveurs et jardiniers",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "30d823b53283209e",
@@ -97,7 +1481,7 @@
         ]
       },
       "dedupeKey": "televendeur b2b experimente hf casablanca hatelya|hatelya|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "9985e80f4ec08b35",
@@ -128,7 +1512,7 @@
         ]
       },
       "dedupeKey": "televendeur b2b experimente hf|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "8edda6e72a93ca71",
@@ -161,7 +1545,7 @@
         ]
       },
       "dedupeKey": "magasinier equipements industriels casablanca globe rh|globe rh|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "47c93f4a3d2de0f0",
@@ -188,7 +1572,7 @@
         ]
       },
       "dedupeKey": "magasinier equipements industriels",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "71229b18a67249e7",
@@ -221,7 +1605,7 @@
         ]
       },
       "dedupeKey": "electromecanicien secteur industriel casablanca talents partners|talents partners|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "6544c60214b0aaa8",
@@ -248,1261 +1632,7 @@
         ]
       },
       "dedupeKey": "electromecanicien secteur industriel",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "470b98cba91e7966",
-      "title": "Storekeeper",
-      "company": "Air Arabia",
-      "city": "Fes",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-storekeeper-recrutement-air-arabia-fes-189418.html",
-      "sourceId": "offre-emploi-storekeeper-recrutement-air-arabia-fes-189418.html",
-      "tags": [
-        "rekrute",
-        "air arabia",
-        "fes",
-        "general"
-      ],
-      "ourSnippet": "Poste de Storekeeper a Fes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "storekeeper|air arabia|fes",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "e4d2ac4c6a690c2e",
-      "title": "Superviseur travaux",
-      "company": "Manpower Agences",
-      "city": "Rabat",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-superviseur-travaux-recrutement-manpower-agences-rabat-189417.html",
-      "sourceId": "offre-emploi-superviseur-travaux-recrutement-manpower-agences-rabat-189417.html",
-      "tags": [
-        "rekrute",
-        "manpower agences",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Superviseur travaux a Rabat. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "superviseur travaux|manpower agences|rabat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "fda0d89a86585fcc",
-      "title": "Ingénieur MOE travaux",
-      "company": "Manpower Agences",
-      "city": "Rabat",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-moe-travaux-recrutement-manpower-agences-rabat-189416.html",
-      "sourceId": "offre-emploi-ingenieur-moe-travaux-recrutement-manpower-agences-rabat-189416.html",
-      "tags": [
-        "rekrute",
-        "manpower agences",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Ingénieur MOE travaux a Rabat. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieur moe travaux|manpower agences|rabat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "cae36c4a8cfd64b2",
-      "title": "Directeur(trice) du Capital Humain",
-      "company": "Es Saadi Marrakech Resort",
-      "city": "Marrakech",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-directeurtrice-du-capital-humain-recrutement-es-saadi-marrakech-resort-marrakech-188147.html",
-      "sourceId": "offre-emploi-directeurtrice-du-capital-humain-recrutement-es-saadi-marrakech-resort-marrakech-188147.html",
-      "tags": [
-        "rekrute",
-        "es saadi marrakech resort",
-        "marrakech",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Directeur(trice) du Capital Humain a Marrakech. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "directeurtrice du capital humain|es saadi marrakech resort|marrakech",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "4c9a55d73a2bd6e5",
-      "title": "Technicien de Maintenance et Réseau Informatique",
-      "company": "Gsm Al Maghrib",
-      "city": "Casablanca",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicien-de-maintenance-et-reseau-informatique-recrutement-gsm-al-maghrib-casablanca-189415.html",
-      "sourceId": "offre-emploi-technicien-de-maintenance-et-reseau-informatique-recrutement-gsm-al-maghrib-casablanca-189415.html",
-      "tags": [
-        "rekrute",
-        "gsm al maghrib",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Technicien de Maintenance et Réseau Informatique a Casablanca. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien de maintenance et reseau informatique|gsm al maghrib|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "c59f70ac9254e6cd",
-      "title": "Agent de prise en charge - Oncologie",
-      "company": "Akdital",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-agent-de-prise-en-charge---oncologie-recrutement-akdital-casablanca-189414.html",
-      "sourceId": "offre-emploi-agent-de-prise-en-charge---oncologie-recrutement-akdital-casablanca-189414.html",
-      "tags": [
-        "rekrute",
-        "akdital",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Agent de prise en charge - Oncologie a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "agent de prise en charge - oncologie|akdital|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "0294d0e64b7a4684",
-      "title": "ngénieur Électricité BET",
-      "company": "Domino Hr Morocco",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ngenieur-electricite-bet-recrutement-domino-hr-morocco-casablanca-189413.html",
-      "sourceId": "offre-emploi-ngenieur-electricite-bet-recrutement-domino-hr-morocco-casablanca-189413.html",
-      "tags": [
-        "rekrute",
-        "domino hr morocco",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de ngénieur Électricité BET a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ngenieur electricite bet|domino hr morocco|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "cc92ad6a9588f1ec",
-      "title": "Stage PFE – Marketing stratégique : Etude de marché (Rémunéré - 6 mois)",
-      "company": "Vinci Energies Afrique De Louest",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe-marketing-strategique-etude-de-marche-remunere---6-mois-recrutement-vinci-energies-afrique-de-louest-casablanca-189412.html",
-      "sourceId": "offre-emploi-stage-pfe-marketing-strategique-etude-de-marche-remunere---6-mois-recrutement-vinci-energies-afrique-de-louest-casablanca-189412.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "vinci energies afrique de louest",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Stage PFE – Marketing stratégique : Etude de marché (Rémunéré - 6 mois) a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stage pfe marketing strategique etude de marche remunere - 6 mois|vinci energies afrique de louest|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "62d3db6e046bed6e",
-      "title": "Senior Brand Content Digital",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-senior-brand-content-digital-recrutement-groupe-labelvie---carrefour-casablanca-189411.html",
-      "sourceId": "offre-emploi-senior-brand-content-digital-recrutement-groupe-labelvie---carrefour-casablanca-189411.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Senior Brand Content Digital a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "senior brand content digital|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "878123740ece43c4",
-      "title": "Chargé Qualité",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-qualite-recrutement-groupe-labelvie---carrefour-casablanca-189410.html",
-      "sourceId": "offre-emploi-charge-qualite-recrutement-groupe-labelvie---carrefour-casablanca-189410.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Chargé Qualité a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "charge qualite|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "b0a2b2bd958c4d4e",
-      "title": "Conseiller clientèle bilingue (Francais/Anglais)",
-      "company": "Atlas Online",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-clientele-bilingue-francaisanglais-recrutement-atlas-online-casablanca-188400.html",
-      "sourceId": "offre-emploi-conseiller-clientele-bilingue-francaisanglais-recrutement-atlas-online-casablanca-188400.html",
-      "tags": [
-        "rekrute",
-        "atlas online",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseiller clientèle bilingue (Francais/Anglais) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseiller clientele bilingue francaisanglais|atlas online|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "4323849fb94abccf",
-      "title": "Ecommerce Manager",
-      "company": "Kitea Group",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ecommerce-manager-recrutement-kitea-group-casablanca-189409.html",
-      "sourceId": "offre-emploi-ecommerce-manager-recrutement-kitea-group-casablanca-189409.html",
-      "tags": [
-        "rekrute",
-        "kitea group",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Ecommerce Manager a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ecommerce manager|kitea group|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "7eaaa89ee3c82d9f",
-      "title": "Technicien Informaticien",
-      "company": "Aya Gold Silver Casablanca Et",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicien-informaticien-recrutement-aya-gold-silver-casablanca-et-peripherie-189408.html",
-      "sourceId": "offre-emploi-technicien-informaticien-recrutement-aya-gold-silver-casablanca-et-peripherie-189408.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver casablanca et",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Technicien Informaticien a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien informaticien|aya gold silver casablanca et|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "0835e4cb880080ee",
-      "title": "Technicien Informaticien",
-      "company": "Aya Gold Silver Taliouine",
-      "city": "Taliouine - Askaoune",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicien-informaticien-recrutement-aya-gold-silver-taliouine---askaoune-189407.html",
-      "sourceId": "offre-emploi-technicien-informaticien-recrutement-aya-gold-silver-taliouine---askaoune-189407.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver taliouine",
-        "taliouine - askaoune",
-        "general"
-      ],
-      "ourSnippet": "Poste de Technicien Informaticien a Taliouine - Askaoune. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien informaticien|aya gold silver taliouine|taliouine - askaoune",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "f9f006215c420fe3",
-      "title": "Chef de projet Digital",
-      "company": "Cac Centrale Automobile Cherifienne",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-projet-digital-recrutement-cac-centrale-automobile-cherifienne-casablanca-189406.html",
-      "sourceId": "offre-emploi-chef-de-projet-digital-recrutement-cac-centrale-automobile-cherifienne-casablanca-189406.html",
-      "tags": [
-        "rekrute",
-        "cac centrale automobile cherifienne",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Chef de projet Digital a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de projet digital|cac centrale automobile cherifienne|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "0d7efe75f35ffb6b",
-      "title": "Responsable Import",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Skhirat",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-import-recrutement-groupe-labelvie---carrefour-skhirat-189209.html",
-      "sourceId": "offre-emploi-responsable-import-recrutement-groupe-labelvie---carrefour-skhirat-189209.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "skhirat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Responsable Import a Skhirat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "responsable import|groupe labelvie carrefour|skhirat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "a72672c7a231f77f",
-      "title": "Real-Time Analyst (RTA) Bilingue FR / ENG (H/F)",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-real-time-analyst-rta-bilingue-fr-eng-hf-recrutement-marketing-call-center-rabat-189405.html",
-      "sourceId": "offre-emploi-real-time-analyst-rta-bilingue-fr-eng-hf-recrutement-marketing-call-center-rabat-189405.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Real-Time Analyst (RTA) Bilingue FR / ENG (H/F) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "real-time analyst rta bilingue fr eng hf|marketing call center|rabat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "193b2bb92b4ce807",
-      "title": "Technicien Mécanicien Engins",
-      "company": "Aya Gold Silver",
-      "city": "Taliouine",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicien-mecanicien-engins-recrutement-aya-gold-silver-taliouine-189404.html",
-      "sourceId": "offre-emploi-technicien-mecanicien-engins-recrutement-aya-gold-silver-taliouine-189404.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "taliouine",
-        "general"
-      ],
-      "ourSnippet": "Poste de Technicien Mécanicien Engins a Taliouine. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien mecanicien engins|aya gold silver|taliouine",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "926a6a6a02cbeb2c",
-      "title": "Electricien Engins",
-      "company": "Aya Gold Silver",
-      "city": "Taliouine",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-electricien-engins-recrutement-aya-gold-silver-taliouine-189403.html",
-      "sourceId": "offre-emploi-electricien-engins-recrutement-aya-gold-silver-taliouine-189403.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "taliouine",
-        "general"
-      ],
-      "ourSnippet": "Poste de Electricien Engins a Taliouine. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "electricien engins|aya gold silver|taliouine",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "af771290cede4157",
-      "title": "Contrôleur de Gestion Opérationnel Junior",
-      "company": "Aya Gold Silver Taliouine Province De",
-      "city": "Taliouine / Province de Taroudant",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-controleur-de-gestion-operationnel-junior-recrutement-aya-gold-silver-taliouine-province-de-taroudant-189402.html",
-      "sourceId": "offre-emploi-controleur-de-gestion-operationnel-junior-recrutement-aya-gold-silver-taliouine-province-de-taroudant-189402.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver taliouine province de",
-        "taliouine province de taroudant",
-        "general"
-      ],
-      "ourSnippet": "Poste de Contrôleur de Gestion Opérationnel Junior a Taliouine / Province de Taroudant. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "controleur de gestion operationnel junior|aya gold silver taliouine province de|taliouine province de taroudant",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "d96ce51ccd9ef95d",
-      "title": "Chef d’équipe EIA",
-      "company": "Aya Gold Silver Taliouine",
-      "city": "Taliouine-Askaoune",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-dequipe-eia-recrutement-aya-gold-silver-taliouine-askaoune-189401.html",
-      "sourceId": "offre-emploi-chef-dequipe-eia-recrutement-aya-gold-silver-taliouine-askaoune-189401.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver taliouine",
-        "taliouine-askaoune",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chef d’équipe EIA a Taliouine-Askaoune. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef dequipe eia|aya gold silver taliouine|taliouine-askaoune",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "5564f8e5260517d4",
-      "title": "Chaudronnier Engins",
-      "company": "Aya Gold Silver",
-      "city": "Taliouine",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chaudronnier-engins-recrutement-aya-gold-silver-taliouine-189400.html",
-      "sourceId": "offre-emploi-chaudronnier-engins-recrutement-aya-gold-silver-taliouine-189400.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "taliouine",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chaudronnier Engins a Taliouine. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chaudronnier engins|aya gold silver|taliouine",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "f78c07e1ff818bae",
-      "title": "Animateur(trice) social(e)",
-      "company": "Aya Gold Silver",
-      "city": "Taliouine",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-animateurtrice-sociale-recrutement-aya-gold-silver-taliouine-188577.html",
-      "sourceId": "offre-emploi-animateurtrice-sociale-recrutement-aya-gold-silver-taliouine-188577.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "taliouine",
-        "general"
-      ],
-      "ourSnippet": "Poste de Animateur(trice) social(e) a Taliouine. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "animateurtrice sociale|aya gold silver|taliouine",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "592e94c6d06eb11f",
-      "title": "Comptable Fournisseur",
-      "company": "Aya Gold Silver",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Comptabilite",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-comptable-fournisseur-recrutement-aya-gold-silver-casablanca-189399.html",
-      "sourceId": "offre-emploi-comptable-fournisseur-recrutement-aya-gold-silver-casablanca-189399.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "casablanca",
-        "comptabilite"
-      ],
-      "ourSnippet": "Poste de Comptable Fournisseur a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "comptable fournisseur|aya gold silver|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "abf41d526bf68395",
-      "title": "Superviseur Traitement - Usines (Taliouine-ASKAOUNE)",
-      "company": "Aya Gold Silver",
-      "city": "Taliouine",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-superviseur-traitement---usines-taliouine-askaoune-recrutement-aya-gold-silver-taliouine-189398.html",
-      "sourceId": "offre-emploi-superviseur-traitement---usines-taliouine-askaoune-recrutement-aya-gold-silver-taliouine-189398.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "taliouine",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Superviseur Traitement - Usines (Taliouine-ASKAOUNE) a Taliouine. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "superviseur traitement - usines taliouine-askaoune|aya gold silver|taliouine",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "3cd189485e563077",
-      "title": "Géologue de Cartographie - Zgounder",
-      "company": "Aya Gold Silver",
-      "city": "Taliouine",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-geologue-de-cartographie---zgounder-recrutement-aya-gold-silver-taliouine-189397.html",
-      "sourceId": "offre-emploi-geologue-de-cartographie---zgounder-recrutement-aya-gold-silver-taliouine-189397.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "taliouine",
-        "general"
-      ],
-      "ourSnippet": "Poste de Géologue de Cartographie - Zgounder a Taliouine. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "geologue de cartographie - zgounder|aya gold silver|taliouine",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "802122ae8777273e",
-      "title": "Géologue d'exploration - BOUMAADINE",
-      "company": "Aya Gold Silver",
-      "city": "Tinejdad",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-geologue-dexploration---boumaadine-recrutement-aya-gold-silver-tinejdad-189396.html",
-      "sourceId": "offre-emploi-geologue-dexploration---boumaadine-recrutement-aya-gold-silver-tinejdad-189396.html",
-      "tags": [
-        "rekrute",
-        "aya gold silver",
-        "tinejdad",
-        "general"
-      ],
-      "ourSnippet": "Poste de Géologue d'exploration - BOUMAADINE a Tinejdad. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "geologue dexploration - boumaadine|aya gold silver|tinejdad",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "3f838aadb027af51",
-      "title": "Ingenieur Structure",
-      "company": "Domino Hr Morocco",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-structure-recrutement-domino-hr-morocco-casablanca-189395.html",
-      "sourceId": "offre-emploi-ingenieur-structure-recrutement-domino-hr-morocco-casablanca-189395.html",
-      "tags": [
-        "rekrute",
-        "domino hr morocco",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Ingenieur Structure a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieur structure|domino hr morocco|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "3c096141ecaa4649",
-      "title": "Data Engineer Microsoft Fabric (H/F) | Casablanca (France)",
-      "company": "Raedy",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-data-engineer-microsoft-fabric-hf-recrutement-raedy-casablanca-189394.html",
-      "sourceId": "offre-emploi-data-engineer-microsoft-fabric-hf-recrutement-raedy-casablanca-189394.html",
-      "tags": [
-        "rekrute",
-        "raedy",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Data Engineer Microsoft Fabric (H/F) | Casablanca (France) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "data engineer microsoft fabric hf casablanca france|raedy|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "5901da26bfbaddd5",
-      "title": "Juriste",
-      "company": "Novec Sale",
-      "city": "Salé, Technopolis",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-juriste-recrutement-novec-sale-technopolis-189393.html",
-      "sourceId": "offre-emploi-juriste-recrutement-novec-sale-technopolis-189393.html",
-      "tags": [
-        "rekrute",
-        "novec sale",
-        "sale technopolis",
-        "general"
-      ],
-      "ourSnippet": "Poste de Juriste a Salé, Technopolis. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "juriste|novec sale|sale technopolis",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "e6c2df1d610943fc",
-      "title": "Project Management Officer (PMO)",
-      "company": "Cac Centrale Automobile Cherifienne",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-project-management-officer-pmo-recrutement-cac-centrale-automobile-cherifienne-casablanca-189392.html",
-      "sourceId": "offre-emploi-project-management-officer-pmo-recrutement-cac-centrale-automobile-cherifienne-casablanca-189392.html",
-      "tags": [
-        "rekrute",
-        "cac centrale automobile cherifienne",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Project Management Officer (PMO) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "project management officer pmo|cac centrale automobile cherifienne|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "375864162cd0b912",
-      "title": "Ingénieur(e) Infrastructure Informatique",
-      "company": "Cid Sala Al",
-      "city": "Sala al Jadida",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieure-infrastructure-informatique-recrutement-cid-sala-al-jadida-189391.html",
-      "sourceId": "offre-emploi-ingenieure-infrastructure-informatique-recrutement-cid-sala-al-jadida-189391.html",
-      "tags": [
-        "rekrute",
-        "cid sala al",
-        "sala al jadida",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Ingénieur(e) Infrastructure Informatique a Sala al Jadida. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieure infrastructure informatique|cid sala al|sala al jadida",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "d3e199c0b4c98cf7",
-      "title": "Agentic Software Lead Engineer",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-agentic-software-lead-engineer-recrutement-alten-maroc-rabat-189390.html",
-      "sourceId": "offre-emploi-agentic-software-lead-engineer-recrutement-alten-maroc-rabat-189390.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Agentic Software Lead Engineer a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "agentic software lead engineer|alten maroc|rabat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "fe60ba22c13a7fe2",
-      "title": "Comptable Réseau Concessionnaire (H/F)",
-      "company": "Jameel Motors",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Comptabilite",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-comptable-reseau-concessionnaire-hf-recrutement-jameel-motors-casablanca-189389.html",
-      "sourceId": "offre-emploi-comptable-reseau-concessionnaire-hf-recrutement-jameel-motors-casablanca-189389.html",
-      "tags": [
-        "rekrute",
-        "jameel motors",
-        "casablanca",
-        "comptabilite"
-      ],
-      "ourSnippet": "Poste de Comptable Réseau Concessionnaire (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "comptable reseau concessionnaire hf|jameel motors|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "f1924fa6aab8f105",
-      "title": "Stage PFE (Rémunéré - 6 mois) – Communication digitale, déploiement de la politique RSE locale et accompagnement des actions RH (H/F)",
-      "company": "Vinci Energies Afrique De Louest",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe-remunere---6-mois-communication-digitale-deploiement-de-la-politique-rse-locale-et-accompagnement-des-actions-rh-hf-recrutement-vinci-energies-afrique-de-louest-casablanca-189388.html",
-      "sourceId": "offre-emploi-stage-pfe-remunere---6-mois-communication-digitale-deploiement-de-la-politique-rse-locale-et-accompagnement-des-actions-rh-hf-recrutement-vinci-energies-afrique-de-louest-casablanca-189388.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "vinci energies afrique de louest",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Stage PFE (Rémunéré - 6 mois) – Communication digitale, déploiement de la politique RSE locale et accompagnement des actions RH (H/F) a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stage pfe remunere - 6 mois communication digitale deploiement de la politique rse locale et accompagnement des actions rh hf|vinci energies afrique de louest|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "74bdadaa5724f34d",
-      "title": "Stage PFE Bac+5 Ressources Humaines - Développement RH - (Stage rémunéré de 6 mois)",
-      "company": "Vinci Energies Afrique De Louest",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stage-pfe-bac5-ressources-humaines---developpement-rh---stage-remunere-de-6-mois-recrutement-vinci-energies-afrique-de-louest-casablanca-189387.html",
-      "sourceId": "offre-emploi-stage-pfe-bac5-ressources-humaines---developpement-rh---stage-remunere-de-6-mois-recrutement-vinci-energies-afrique-de-louest-casablanca-189387.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "vinci energies afrique de louest",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Stage PFE Bac+5 Ressources Humaines - Développement RH - (Stage rémunéré de 6 mois) a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stage pfe bac5 ressources humaines - developpement rh - stage remunere de 6 mois|vinci energies afrique de louest|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "53f5a258b2e947de",
-      "title": "Recrutement – Plusieurs postes dans le secteur du Retail Sportif (H/F)",
-      "company": "Plusieurs Postes Dans Le Secteur Du Retail Sportif Hf Recrutement Confidentiel",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-recrutement-plusieurs-postes-dans-le-secteur-du-retail-sportif-hf-recrutement-confidentiel-casablanca-189386.html",
-      "sourceId": "offre-emploi-recrutement-plusieurs-postes-dans-le-secteur-du-retail-sportif-hf-recrutement-confidentiel-casablanca-189386.html",
-      "tags": [
-        "rekrute",
-        "plusieurs postes dans le secteur du retail sportif hf recrutement confidentiel",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Recrutement – Plusieurs postes dans le secteur du Retail Sportif (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "recrutement plusieurs postes dans le secteur du retail sportif hf|plusieurs postes dans le secteur du retail sportif hf recrutement confidentiel|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "93064690cd42aec8",
-      "title": "Chef de Produit / Product Manager (H/F)",
-      "company": "Jameel Motors",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-08T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-produit-product-manager-hf-recrutement-jameel-motors-casablanca-189384.html",
-      "sourceId": "offre-emploi-chef-de-produit-product-manager-hf-recrutement-jameel-motors-casablanca-189384.html",
-      "tags": [
-        "rekrute",
-        "jameel motors",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Chef de Produit / Product Manager (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de produit product manager hf|jameel motors|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "50d37c5bcd4b7918",
@@ -1537,7 +1667,7 @@
         ]
       },
       "dedupeKey": "technicien chimiste inorganic agadir humain hr|humain hr|agadir",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "0fe37c4719d44066",
@@ -1565,7 +1695,7 @@
         ]
       },
       "dedupeKey": "technicien chimiste inorganic",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "7058b69c46a19c20",
@@ -1598,7 +1728,7 @@
         ]
       },
       "dedupeKey": "technicien en secretariat et bureautique marrakech t consult|t consult|marrakech",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "04e629dab0e13e14",
@@ -1625,7 +1755,7 @@
         ]
       },
       "dedupeKey": "technicien en secretariat et bureautique",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "3b40f1ba5c54d0b9",
@@ -1660,7 +1790,7 @@
         ]
       },
       "dedupeKey": "enseignante primaire mohammedia groupe scolaire jean mermoz|groupe scolaire jean mermoz|mohammedia",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "a43e3e9a54e08598",
@@ -1688,7 +1818,7 @@
         ]
       },
       "dedupeKey": "enseignante primaire",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "5b295ff3eec68460",
@@ -1722,7 +1852,7 @@
         ]
       },
       "dedupeKey": "assistant administratif bilingue coreen francais rabat rabat korail morocco branch|korail morocco branch|rabat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "c39717653f724b5f",
@@ -1753,7 +1883,7 @@
         ]
       },
       "dedupeKey": "assistant administratif bilingue coreen francais rabat|rabat",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "262024ff29442192",
@@ -1786,7 +1916,7 @@
         ]
       },
       "dedupeKey": "trafic manager route de mediouna casablanca mall zelij distribution|mall zelij distribution|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "1943edd7a6a8423c",
@@ -1816,40 +1946,7 @@
         ]
       },
       "dedupeKey": "trafic manager route de mediouna|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "21490194551e6339",
-      "title": "gérante sur site – Kénitra, BETA DOR",
-      "company": "BETA DOR",
-      "city": "Kenitra",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-01T13:25:20.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/gerante-sur-site-kenitra-beta-dor",
-      "sourceId": "gerante-sur-site-kenitra-beta-dor",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "beta dor",
-        "gerant",
-        "kenitra",
-        "tech"
-      ],
-      "ourSnippet": "Poste de gérante sur site – Kénitra, BETA DOR a Kenitra. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "gerante sur site kenitra beta dor|beta dor|kenitra",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "b2e4f0d0f57426fa",
@@ -1876,7 +1973,7 @@
         ]
       },
       "dedupeKey": "gerante sur site",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "eb0defc1e077850a",
@@ -1905,7 +2002,7 @@
         ]
       },
       "dedupeKey": "cuisinier|beta dor description du poste dans le cadre du renforcement de notre equipe",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "31eabd565c5a12c7",
@@ -1933,7 +2030,7 @@
         ]
       },
       "dedupeKey": "chef dequipe technique frigoriste senior",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "9e0de424ac891e39",
@@ -1961,7 +2058,7 @@
         ]
       },
       "dedupeKey": "conseillers commerciaux btob 6000 dh prime deplafonnee possibilite du teletravail",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "44cbebabad50cb83",
@@ -1988,7 +2085,7 @@
         ]
       },
       "dedupeKey": "media buyer google ads fes",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "4655805d2faa8cbe",
@@ -2015,7 +2112,7 @@
         ]
       },
       "dedupeKey": "assistante commerciale",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "bcf7886baec67944",
@@ -2042,7 +2139,7 @@
         ]
       },
       "dedupeKey": "patissierere qualifiee",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "b4456eac4284cea7",
@@ -2072,7 +2169,7 @@
         ]
       },
       "dedupeKey": "technicien topo|marrakech",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "184e2633e36ce955",
@@ -2099,7 +2196,7 @@
         ]
       },
       "dedupeKey": "ferronnier qualifie",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "a3a0c9c02b11ee83",
@@ -2126,37 +2223,7 @@
         ]
       },
       "dedupeKey": "menuisier qualifie",
-      "createdAt": "2026-12-08T16:36:14.190Z"
-    },
-    {
-      "id": "8a54762ba85602dd",
-      "title": "CADRE COMMERCIAL B2B Secteur : Groupe industriel – Casablanca",
-      "city": "Casablanca",
-      "remote": "Unknown",
-      "category": "Vente",
-      "postedAt": "2026-11-28T15:20:23.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/cadre-commercial-b2b-secteur-groupe-industriel-casablanca-casablanca-globe-rh",
-      "sourceId": "cadre-commercial-b2b-secteur-groupe-industriel-casablanca-casablanca-globe-rh",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "casablanca",
-        "vente"
-      ],
-      "ourSnippet": "Poste de CADRE COMMERCIAL B2B Secteur : Groupe industriel – Casablanca a Casablanca. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 66,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "cadre commercial b2b secteur groupe industriel casablanca|casablanca",
-      "createdAt": "2026-12-08T16:36:14.190Z"
+      "createdAt": "2026-12-09T18:52:45.503Z"
     },
     {
       "id": "9f6900301d3fe921",
