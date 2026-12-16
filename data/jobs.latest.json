@@ -1,7 +1,1182 @@
 {
-  "updatedAt": "2026-12-16T01:04:29.413Z",
+  "updatedAt": "2026-12-16T15:55:55.378Z",
   "total": 80,
   "jobs": [
+    {
+      "id": "c8d29b80fc3a9893",
+      "title": "Débutant en santé – Tout le Maroc, Winerteam",
+      "company": "Winerteam",
+      "city": "Tout le Maroc",
+      "remote": "Unknown",
+      "category": "Sante",
+      "postedAt": "2026-12-16T09:26:42.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/offre-general-tout-le-maroc-winer-team",
+      "sourceId": "offre-general-tout-le-maroc-winer-team",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "tout le maroc",
+        "winerteam",
+        "sante"
+      ],
+      "ourSnippet": "Poste de Débutant en santé – Tout le Maroc, Winerteam a Tout le Maroc. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "debutant en sante tout le maroc winerteam|winerteam|tout le maroc",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "e3ce1fec3eb4d0fd",
+      "title": "Débutant en santé",
+      "remote": "Unknown",
+      "category": "Sante",
+      "postedAt": "2026-12-16T09:26:42.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/offre-general-tout-le-maroc-winer-team",
+      "sourceId": "offre-general-tout-le-maroc-winer-team",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "sante"
+      ],
+      "ourSnippet": "Poste de Débutant en santé au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "debutant en sante",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "46517913b18d45cc",
+      "title": "Agent commercial – Kénitra, Le paradis du papier",
+      "company": "Le paradis du papier",
+      "city": "Kenitra",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-16T09:25:59.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/agent-commercial-kenitra-le-paradis-du-papier",
+      "sourceId": "agent-commercial-kenitra-le-paradis-du-papier",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "agent commercial",
+        "commercial",
+        "kenitra",
+        "le paradis du papier",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Agent commercial – Kénitra, Le paradis du papier a Kenitra. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "agent commercial kenitra le paradis du papier|le paradis du papier|kenitra",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "e6d4835b4e8cbd3e",
+      "title": "Agent commercial",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-16T09:25:59.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/agent-commercial-kenitra-le-paradis-du-papier",
+      "sourceId": "agent-commercial-kenitra-le-paradis-du-papier",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Agent commercial au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "agent commercial",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "1cd1f82aaa322566",
+      "title": "chargé de clientèle",
+      "company": "Gsm Al Maghrib",
+      "city": "Marrakech",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-clientele-recrutement-gsm-al-maghrib-marrakech-189706.html",
+      "sourceId": "offre-emploi-charge-de-clientele-recrutement-gsm-al-maghrib-marrakech-189706.html",
+      "tags": [
+        "rekrute",
+        "gsm al maghrib",
+        "marrakech",
+        "general"
+      ],
+      "ourSnippet": "Poste de chargé de clientèle a Marrakech. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charge de clientele|gsm al maghrib|marrakech",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "c3a3f5576b373dca",
+      "title": "Jeunes diplômés : Programme Manager de rayon - Tout le Maroc",
+      "company": "Groupe Labelvie Carrefour Tout Le",
+      "city": "Tout le maroc",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-jeunes-diplomes-programme-manager-de-rayon---tout-le-maroc-recrutement-groupe-labelvie---carrefour-tout-le-maroc-189704.html",
+      "sourceId": "offre-emploi-jeunes-diplomes-programme-manager-de-rayon---tout-le-maroc-recrutement-groupe-labelvie---carrefour-tout-le-maroc-189704.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour tout le",
+        "tout le maroc",
+        "general"
+      ],
+      "ourSnippet": "Poste de Jeunes diplômés : Programme Manager de rayon - Tout le Maroc a Tout le maroc. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "jeunes diplomes programme manager de rayon - tout le maroc|groupe labelvie carrefour tout le|tout le maroc",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "88b69d3e2a7deb1f",
+      "title": "Directeur Conseilleur Franchise",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-directeur-conseilleur-franchise-recrutement-groupe-labelvie---carrefour-casablanca-189705.html",
+      "sourceId": "offre-emploi-directeur-conseilleur-franchise-recrutement-groupe-labelvie---carrefour-casablanca-189705.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Directeur Conseilleur Franchise a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "directeur conseilleur franchise|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "62989a2155505caf",
+      "title": "Assistant(e) régional(e)",
+      "company": "Fondation Arrawaj",
+      "city": "Maroc",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-assistante-regionale-recrutement-fondation-arrawaj-maroc-189703.html",
+      "sourceId": "offre-emploi-assistante-regionale-recrutement-fondation-arrawaj-maroc-189703.html",
+      "tags": [
+        "rekrute",
+        "fondation arrawaj",
+        "maroc",
+        "general"
+      ],
+      "ourSnippet": "Poste de Assistant(e) régional(e) a Maroc. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "assistante regionale|fondation arrawaj|maroc",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "f16b22866fd49161",
+      "title": "Superviseur Polyvalent",
+      "company": "Ocs Group",
+      "city": "Marrakech",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-superviseur-polyvalent-recrutement-ocs-group-marrakech-189702.html",
+      "sourceId": "offre-emploi-superviseur-polyvalent-recrutement-ocs-group-marrakech-189702.html",
+      "tags": [
+        "rekrute",
+        "ocs group",
+        "marrakech",
+        "general"
+      ],
+      "ourSnippet": "Poste de Superviseur Polyvalent a Marrakech. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "superviseur polyvalent|ocs group|marrakech",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "a27a8048d2546403",
+      "title": "Superviseur Polyvalent",
+      "company": "Ocs Group",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-superviseur-polyvalent-recrutement-ocs-group-tanger-189701.html",
+      "sourceId": "offre-emploi-superviseur-polyvalent-recrutement-ocs-group-tanger-189701.html",
+      "tags": [
+        "rekrute",
+        "ocs group",
+        "tanger",
+        "general"
+      ],
+      "ourSnippet": "Poste de Superviseur Polyvalent a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "superviseur polyvalent|ocs group|tanger",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "f90d1f5b7c02e553",
+      "title": "Responsable Administratif et Financier Sénior",
+      "company": "Confidentiel",
+      "city": "Meknes",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-administratif-et-financier-senior-recrutement-confidentiel-meknes-189700.html",
+      "sourceId": "offre-emploi-responsable-administratif-et-financier-senior-recrutement-confidentiel-meknes-189700.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "meknes",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable Administratif et Financier Sénior a Meknes. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable administratif et financier senior|confidentiel|meknes",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "502bb5199351849f",
+      "title": "Technicien(ne) qualité FAI",
+      "company": "Akkodis Maroc",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicienne-qualite-fai-recrutement-akkodis-maroc-tanger-178157.html",
+      "sourceId": "offre-emploi-technicienne-qualite-fai-recrutement-akkodis-maroc-tanger-178157.html",
+      "tags": [
+        "rekrute",
+        "akkodis maroc",
+        "tanger",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Technicien(ne) qualité FAI a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technicienne qualite fai|akkodis maroc|tanger",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "fed79101b79f0e72",
+      "title": "Conseiller Clientèle Zaio (H/F)",
+      "company": "Attijariwafa Bank",
+      "city": "Nador",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-clientele-zaio-hf-recrutement-attijariwafa-bank-nador-189699.html",
+      "sourceId": "offre-emploi-conseiller-clientele-zaio-hf-recrutement-attijariwafa-bank-nador-189699.html",
+      "tags": [
+        "rekrute",
+        "attijariwafa bank",
+        "nador",
+        "general"
+      ],
+      "ourSnippet": "Poste de Conseiller Clientèle Zaio (H/F) a Nador. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "conseiller clientele zaio hf|attijariwafa bank|nador",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "d035026449b48b84",
+      "title": "Hôtesse d'accueil DENZA",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-hotesse-daccueil-denza-recrutement-auto-nejma-maroc-s.a.-rabat-189698.html",
+      "sourceId": "offre-emploi-hotesse-daccueil-denza-recrutement-auto-nejma-maroc-s.a.-rabat-189698.html",
+      "tags": [
+        "rekrute",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Hôtesse d'accueil DENZA a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 79,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise absente",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "hotesse daccueil denza|rabat",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "78935ff93d683447",
+      "title": "Service Desk Analyst (Germanophone)",
+      "company": "Hcltech",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-service-desk-analyst-germanophone-recrutement-hcltech-rabat-189697.html",
+      "sourceId": "offre-emploi-service-desk-analyst-germanophone-recrutement-hcltech-rabat-189697.html",
+      "tags": [
+        "rekrute",
+        "hcltech",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Service Desk Analyst (Germanophone) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "service desk analyst germanophone|hcltech|rabat",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "84f5b54cc234388b",
+      "title": "Service Desk Analyst - Italian speaker",
+      "company": "Hcltech Sale El",
+      "city": "El Jadida",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-service-desk-analyst---italian-speaker-recrutement-hcltech-sale-el-jadida-189696.html",
+      "sourceId": "offre-emploi-service-desk-analyst---italian-speaker-recrutement-hcltech-sale-el-jadida-189696.html",
+      "tags": [
+        "rekrute",
+        "hcltech sale el",
+        "el jadida",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Service Desk Analyst - Italian speaker a El Jadida. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "service desk analyst - italian speaker|hcltech sale el|el jadida",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "776cd85d8aeaf5ad",
+      "title": "Responsable Assistance Technique Et Garantie",
+      "company": "Auto Hall",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-assistance-technique-et-garantie-recrutement-auto-hall-casablanca-189695.html",
+      "sourceId": "offre-emploi-responsable-assistance-technique-et-garantie-recrutement-auto-hall-casablanca-189695.html",
+      "tags": [
+        "rekrute",
+        "auto hall",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable Assistance Technique Et Garantie a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable assistance technique et garantie|auto hall|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "29b5ce6ed6c22c9b",
+      "title": "Sales Excellence Manager – Ventes",
+      "company": "Maroc Climate And Security Mcs Carrier",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-sales-excellence-manager-ventes-recrutement-maroc-climate-and-security-mcs---carrier-casablanca-189694.html",
+      "sourceId": "offre-emploi-sales-excellence-manager-ventes-recrutement-maroc-climate-and-security-mcs---carrier-casablanca-189694.html",
+      "tags": [
+        "rekrute",
+        "maroc climate and security mcs carrier",
+        "casablanca",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Sales Excellence Manager – Ventes a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "sales excellence manager ventes|maroc climate and security mcs carrier|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "756c8c17186234f4",
+      "title": "CHEF ATELIER SAV (automobile)",
+      "company": "Meski Invest Riva Industries Beni",
+      "city": "Béni Mellal",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-atelier-sav-automobile-recrutement-meski-invest---riva-industries-beni-mellal-188237.html",
+      "sourceId": "offre-emploi-chef-atelier-sav-automobile-recrutement-meski-invest---riva-industries-beni-mellal-188237.html",
+      "tags": [
+        "rekrute",
+        "meski invest riva industries beni",
+        "beni mellal",
+        "general"
+      ],
+      "ourSnippet": "Poste de CHEF ATELIER SAV (automobile) a Béni Mellal. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chef atelier sav automobile|meski invest riva industries beni|beni mellal",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "d197fa2780aea167",
+      "title": "Agent de recouvrement",
+      "company": "Transmel",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-agent-de-recouvrement-recrutement-transmel-casablanca-189693.html",
+      "sourceId": "offre-emploi-agent-de-recouvrement-recrutement-transmel-casablanca-189693.html",
+      "tags": [
+        "rekrute",
+        "transmel",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Agent de recouvrement a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "agent de recouvrement|transmel|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "ba65a2c57e224adf",
+      "title": "Ingénieur DevSecOps - Sécurité Cloud (F/H)",
+      "company": "Sofrecom Maroc",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-devsecops---securite-cloud-fh-recrutement-sofrecom-maroc-casablanca-189692.html",
+      "sourceId": "offre-emploi-ingenieur-devsecops---securite-cloud-fh-recrutement-sofrecom-maroc-casablanca-189692.html",
+      "tags": [
+        "rekrute",
+        "sofrecom maroc",
+        "casablanca",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Ingénieur DevSecOps - Sécurité Cloud (F/H) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur devsecops - securite cloud fh|sofrecom maroc|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "c5827ff947930758",
+      "title": "Directeur Adjoint D'hypermarché (H/F)",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-directeur-adjoint-dhypermarche-hf-recrutement-groupe-labelvie---carrefour-casablanca-188951.html",
+      "sourceId": "offre-emploi-directeur-adjoint-dhypermarche-hf-recrutement-groupe-labelvie---carrefour-casablanca-188951.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Directeur Adjoint D'hypermarché (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "directeur adjoint dhypermarche hf|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "c65108ff2ab819f1",
+      "title": "Community Manager",
+      "company": "Axa Services Maroc Sala Al",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-community-manager-recrutement-axa-services-maroc-sala-al-jadida-189691.html",
+      "sourceId": "offre-emploi-community-manager-recrutement-axa-services-maroc-sala-al-jadida-189691.html",
+      "tags": [
+        "rekrute",
+        "axa services maroc sala al",
+        "rabat",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Community Manager a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "community manager|axa services maroc sala al|rabat",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "13e62ca2862fd08a",
+      "title": "HR Business Partner",
+      "company": "Smollan Morocco",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-hr-business-partner-recrutement-smollan-morocco-casablanca-189690.html",
+      "sourceId": "offre-emploi-hr-business-partner-recrutement-smollan-morocco-casablanca-189690.html",
+      "tags": [
+        "rekrute",
+        "smollan morocco",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de HR Business Partner a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "hr business partner|smollan morocco|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "bebbf56bec2d08f7",
+      "title": "Commerciale en Télévente Tourisme Médical Mira Clinic Casablanca",
+      "company": "Mira Clinic",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-commerciale-en-televente-tourisme-medical-mira-clinic-casablanca-recrutement-mira-clinic-casablanca-189689.html",
+      "sourceId": "offre-emploi-commerciale-en-televente-tourisme-medical-mira-clinic-casablanca-recrutement-mira-clinic-casablanca-189689.html",
+      "tags": [
+        "rekrute",
+        "mira clinic",
+        "casablanca",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Commerciale en Télévente Tourisme Médical Mira Clinic Casablanca a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "commerciale en televente tourisme medical mira clinic casablanca|mira clinic|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "822232af9fa09c9b",
+      "title": "Responsable Comptabilité",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-comptabilite-recrutement-groupe-labelvie---carrefour-casablanca-189688.html",
+      "sourceId": "offre-emploi-responsable-comptabilite-recrutement-groupe-labelvie---carrefour-casablanca-189688.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Responsable Comptabilité a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable comptabilite|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "7ccd17d022875375",
+      "title": "Stagiaire Marketing",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Skhirat",
+      "contract": "Stage",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-marketing-recrutement-groupe-labelvie---carrefour-skhirat-189687.html",
+      "sourceId": "offre-emploi-stagiaire-marketing-recrutement-groupe-labelvie---carrefour-skhirat-189687.html",
+      "tags": [
+        "rekrute",
+        "stage",
+        "groupe labelvie carrefour",
+        "skhirat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Stagiaire Marketing a Skhirat. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "stagiaire marketing|groupe labelvie carrefour|skhirat",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "c5c9fe48d6f6e5d5",
+      "title": "Assistant Juridique",
+      "company": "Ingelec",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-assistant-juridique-recrutement-ingelec-casablanca-189686.html",
+      "sourceId": "offre-emploi-assistant-juridique-recrutement-ingelec-casablanca-189686.html",
+      "tags": [
+        "rekrute",
+        "ingelec",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Assistant Juridique a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "assistant juridique|ingelec|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "5977c3074c9eeaf8",
+      "title": "Chargé(e) d'accueil - Tanger",
+      "company": "Saham Bank",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chargee-daccueil---tanger-recrutement-saham-bank-tanger-189685.html",
+      "sourceId": "offre-emploi-chargee-daccueil---tanger-recrutement-saham-bank-tanger-189685.html",
+      "tags": [
+        "rekrute",
+        "saham bank",
+        "tanger",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé(e) d'accueil - Tanger a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chargee daccueil - tanger|saham bank|tanger",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "7f392ebed7862902",
+      "title": "Data Scientist / Machine Learning Engineer (F/H)",
+      "company": "Cgi Technologies Et Solutions Maroc",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-data-scientist-machine-learning-engineer-fh-recrutement-cgi-technologies-et-solutions-maroc-rabat-189684.html",
+      "sourceId": "offre-emploi-data-scientist-machine-learning-engineer-fh-recrutement-cgi-technologies-et-solutions-maroc-rabat-189684.html",
+      "tags": [
+        "rekrute",
+        "cgi technologies et solutions maroc",
+        "rabat",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Data Scientist / Machine Learning Engineer (F/H) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "data scientist machine learning engineer fh|cgi technologies et solutions maroc|rabat",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "f342234627023bd0",
+      "title": "Technico-Commercial(e) Industriel(le) – Secteur Automobile",
+      "company": "Eni Group",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-technico-commerciale-industrielle-secteur-automobile-recrutement-eni-group-tanger-189462.html",
+      "sourceId": "offre-emploi-technico-commerciale-industrielle-secteur-automobile-recrutement-eni-group-tanger-189462.html",
+      "tags": [
+        "rekrute",
+        "eni group",
+        "tanger",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Technico-Commercial(e) Industriel(le) – Secteur Automobile a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technico-commerciale industrielle secteur automobile|eni group|tanger",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "3d001712dc00f918",
+      "title": "Ingénieur Études Génie Civil / Post-Tension",
+      "company": "Eni Group",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-etudes-genie-civil-post-tension-recrutement-eni-group-rabat-188642.html",
+      "sourceId": "offre-emploi-ingenieur-etudes-genie-civil-post-tension-recrutement-eni-group-rabat-188642.html",
+      "tags": [
+        "rekrute",
+        "eni group",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Ingénieur Études Génie Civil / Post-Tension a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur etudes genie civil post-tension|eni group|rabat",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "b9636017c18bf89f",
+      "title": "Chef de département régional",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Maroc",
+      "contract": "CDI",
+      "experience": "5+",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-departement-regional-recrutement-groupe-labelvie---carrefour-maroc-189683.html",
+      "sourceId": "offre-emploi-chef-de-departement-regional-recrutement-groupe-labelvie---carrefour-maroc-189683.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "maroc",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chef de département régional a Maroc. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chef de departement regional|groupe labelvie carrefour|maroc",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "8c4ad07b4c91e524",
+      "title": "Responsable prospection",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-prospection-recrutement-groupe-labelvie---carrefour-casablanca-189682.html",
+      "sourceId": "offre-emploi-responsable-prospection-recrutement-groupe-labelvie---carrefour-casablanca-189682.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable prospection a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable prospection|groupe labelvie carrefour|casablanca",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "90c67d78292907bc",
+      "title": "Ingénieur Planification (H/F)",
+      "company": "Sothema",
+      "city": "BOUSKOURA",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-planification-hf-recrutement-sothema-bouskoura-189681.html",
+      "sourceId": "offre-emploi-ingenieur-planification-hf-recrutement-sothema-bouskoura-189681.html",
+      "tags": [
+        "rekrute",
+        "sothema",
+        "bouskoura",
+        "general"
+      ],
+      "ourSnippet": "Poste de Ingénieur Planification (H/F) a BOUSKOURA. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur planification hf|sothema|bouskoura",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "815016060e28c0d8",
+      "title": "Ingénieur Qualité (Secteur agroalimentaire)",
+      "company": "Groupe Bel",
+      "city": "Tanger",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-qualite-secteur-agroalimentaire-recrutement-groupe-bel-tanger-188616.html",
+      "sourceId": "offre-emploi-ingenieur-qualite-secteur-agroalimentaire-recrutement-groupe-bel-tanger-188616.html",
+      "tags": [
+        "rekrute",
+        "groupe bel",
+        "tanger",
+        "tech"
+      ],
+      "ourSnippet": "Poste de Ingénieur Qualité (Secteur agroalimentaire) a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur qualite secteur agroalimentaire|groupe bel|tanger",
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
     {
       "id": "f960cd82d2988c6e",
       "title": "COMPTABLE FEMME – Marrakech, MENABILAIT SUD MARRAKECH",
@@ -33,7 +1208,7 @@
         ]
       },
       "dedupeKey": "comptable femme marrakech menabilait sud marrakech|menabilait sud marrakech|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "08fca6dfcb577626",
@@ -60,7 +1235,7 @@
         ]
       },
       "dedupeKey": "comptable femme",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "411eac9173a835ea",
@@ -94,7 +1269,7 @@
         ]
       },
       "dedupeKey": "agent administratif douanier declarant en douane el jadida talents partners|talents partners|el jadida",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "b1288ba4af8441ac",
@@ -121,7 +1296,7 @@
         ]
       },
       "dedupeKey": "agent administratif douanier declarant en douane",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "065e4fa926509b77",
@@ -154,7 +1329,7 @@
         ]
       },
       "dedupeKey": "charge it|compagnie generale des parkings|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "5ba52d0e3a696511",
@@ -187,40 +1362,7 @@
         ]
       },
       "dedupeKey": "chargee moyens generaux|tmsa|tetouan",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "518ed692d3edea52",
-      "title": "HR Coordinator",
-      "company": "Confidentiel",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-hr-coordinator-recrutement-confidentiel-casablanca-189678.html",
-      "sourceId": "offre-emploi-hr-coordinator-recrutement-confidentiel-casablanca-189678.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de HR Coordinator a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "hr coordinator|confidentiel|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "be71ad984909fdc7",
@@ -253,7 +1395,7 @@
         ]
       },
       "dedupeKey": "technicien de laboratoire liants hydraulique|domino hr morocco|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "b0e041c2f854344d",
@@ -286,7 +1428,7 @@
         ]
       },
       "dedupeKey": "directeur business unit industriellehf|xcdm maroc|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "24289b19bdbf30a2",
@@ -318,7 +1460,7 @@
         ]
       },
       "dedupeKey": "technicien de maintenance et reseau informatique|gsm al maghrib|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "6471e5928f8d55b8",
@@ -351,7 +1493,7 @@
         ]
       },
       "dedupeKey": "chargee de clientele fes|gsm al maghrib|fes",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "6a8f1e1979eeb6d3",
@@ -384,1032 +1526,7 @@
         ]
       },
       "dedupeKey": "architecte dinterieur designer|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "e2819b1f1dee3130",
-      "title": "Chef De Projet Senior",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-projet-senior-recrutement-groupe-labelvie---carrefour-casablanca-189669.html",
-      "sourceId": "offre-emploi-chef-de-projet-senior-recrutement-groupe-labelvie---carrefour-casablanca-189669.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chef De Projet Senior a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de projet senior|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "ef8d960dc5c6d184",
-      "title": "Superviseur Mersh plan",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-superviseur-mersh-plan-recrutement-groupe-labelvie---carrefour-casablanca-189671.html",
-      "sourceId": "offre-emploi-superviseur-mersh-plan-recrutement-groupe-labelvie---carrefour-casablanca-189671.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Superviseur Mersh plan a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "superviseur mersh plan|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "283905f41c79af23",
-      "title": "Chef de projet concept et innovation",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-projet-concept-et-innovation-recrutement-groupe-labelvie---carrefour-casablanca-189670.html",
-      "sourceId": "offre-emploi-chef-de-projet-concept-et-innovation-recrutement-groupe-labelvie---carrefour-casablanca-189670.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chef de projet concept et innovation a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de projet concept et innovation|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "b774c6407091633d",
-      "title": "Coach & Déploiement E-commerce",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-coach-deploiement-e-commerce-recrutement-groupe-labelvie---carrefour-casablanca-189668.html",
-      "sourceId": "offre-emploi-coach-deploiement-e-commerce-recrutement-groupe-labelvie---carrefour-casablanca-189668.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Coach & Déploiement E-commerce a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "coach deploiement e-commerce|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "d6b83530474b598f",
-      "title": "Offre De Stage Rémunéré – Assistante Rh",
-      "company": "Transmel",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-offre-de-stage-remunere-assistante-rh-recrutement-transmel-casablanca-189667.html",
-      "sourceId": "offre-emploi-offre-de-stage-remunere-assistante-rh-recrutement-transmel-casablanca-189667.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "transmel",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Offre De Stage Rémunéré – Assistante Rh a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "offre de stage remunere assistante rh|transmel|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "402c260d7025f6f7",
-      "title": "Collaborateur / collaboratrice Comptable confirmé/e",
-      "company": "Soreco",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Comptabilite",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-collaborateur-collaboratrice-comptable-confirmee-recrutement-soreco-rabat-189263.html",
-      "sourceId": "offre-emploi-collaborateur-collaboratrice-comptable-confirmee-recrutement-soreco-rabat-189263.html",
-      "tags": [
-        "rekrute",
-        "soreco",
-        "rabat",
-        "comptabilite"
-      ],
-      "ourSnippet": "Poste de Collaborateur / collaboratrice Comptable confirmé/e a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "collaborateur collaboratrice comptable confirmee|soreco|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "b71e8590f9a8cf03",
-      "title": "Buscamos asesores de atención al cliente hispanohablantes en Marrakech",
-      "company": "Concentrix",
-      "city": "Marrakech",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-buscamos-asesores-de-atencion-al-cliente-hispanohablantes-en-marrakech-recrutement-concentrix-marrakech-189666.html",
-      "sourceId": "offre-emploi-buscamos-asesores-de-atencion-al-cliente-hispanohablantes-en-marrakech-recrutement-concentrix-marrakech-189666.html",
-      "tags": [
-        "rekrute",
-        "concentrix",
-        "marrakech",
-        "general"
-      ],
-      "ourSnippet": "Poste de Buscamos asesores de atención al cliente hispanohablantes en Marrakech a Marrakech. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "buscamos asesores de atencion al cliente hispanohablantes en marrakech|concentrix|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "fc805ea6ac423fd6",
-      "title": "Senior Backend Developer (F/H)",
-      "company": "Sofrecom Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-senior-backend-developer-fh-recrutement-sofrecom-maroc-rabat-189665.html",
-      "sourceId": "offre-emploi-senior-backend-developer-fh-recrutement-sofrecom-maroc-rabat-189665.html",
-      "tags": [
-        "rekrute",
-        "sofrecom maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Senior Backend Developer (F/H) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "senior backend developer fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "faf029d2c8b02bb1",
-      "title": "Technicien Helpdesk Advanced (H/F) – Shift de Nuit | Français & Anglais",
-      "company": "Manpower Agences",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-technicien-helpdesk-advanced-hf-shift-de-nuit-francais-anglais-recrutement-manpower-agences-casablanca-189664.html",
-      "sourceId": "offre-emploi-technicien-helpdesk-advanced-hf-shift-de-nuit-francais-anglais-recrutement-manpower-agences-casablanca-189664.html",
-      "tags": [
-        "rekrute",
-        "manpower agences",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Technicien Helpdesk Advanced (H/F) – Shift de Nuit | Français & Anglais a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien helpdesk advanced hf shift de nuit francais anglais|manpower agences|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "54fe0161820f5749",
-      "title": "Commerciaux B2B, Chasse & Développement",
-      "company": "Ocs Group",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-commerciaux-b2b-chasse-developpement-recrutement-ocs-group-casablanca-189663.html",
-      "sourceId": "offre-emploi-commerciaux-b2b-chasse-developpement-recrutement-ocs-group-casablanca-189663.html",
-      "tags": [
-        "rekrute",
-        "ocs group",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Commerciaux B2B, Chasse & Développement a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "commerciaux b2b chasse developpement|ocs group|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "3f7c264723a0448d",
-      "title": "Concepteur Développeur Fullstack (F/H)",
-      "company": "Sofrecom Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-concepteur-developpeur-fullstack-fh-recrutement-sofrecom-maroc-rabat-189662.html",
-      "sourceId": "offre-emploi-concepteur-developpeur-fullstack-fh-recrutement-sofrecom-maroc-rabat-189662.html",
-      "tags": [
-        "rekrute",
-        "sofrecom maroc",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Concepteur Développeur Fullstack (F/H) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "concepteur developpeur fullstack fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "d3dae503acde666f",
-      "title": "Ingénieur Système virtualisation et Cloud (F/H)",
-      "company": "Sofrecom Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-systeme-virtualisation-et-cloud-fh-recrutement-sofrecom-maroc-rabat-189661.html",
-      "sourceId": "offre-emploi-ingenieur-systeme-virtualisation-et-cloud-fh-recrutement-sofrecom-maroc-rabat-189661.html",
-      "tags": [
-        "rekrute",
-        "sofrecom maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Ingénieur Système virtualisation et Cloud (F/H) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "ingenieur systeme virtualisation et cloud fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "a44d62935bb0c5cb",
-      "title": "Hr Business Partner Junior (Hrbp)",
-      "company": "Maroc Climate And Security Mcs Carrier",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-hr-business-partner-junior-hrbp-recrutement-maroc-climate-and-security-mcs---carrier-casablanca-189660.html",
-      "sourceId": "offre-emploi-hr-business-partner-junior-hrbp-recrutement-maroc-climate-and-security-mcs---carrier-casablanca-189660.html",
-      "tags": [
-        "rekrute",
-        "maroc climate and security mcs carrier",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Hr Business Partner Junior (Hrbp) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "hr business partner junior hrbp|maroc climate and security mcs carrier|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "77900468edf959b0",
-      "title": "Comptable - Comptabilité ivoirienne / SYSCOHADA (H/F)",
-      "company": "Confidentiel",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-comptable---comptabilite-ivoirienne-syscohada-hf-recrutement-confidentiel-rabat-189644.html",
-      "sourceId": "offre-emploi-comptable---comptabilite-ivoirienne-syscohada-hf-recrutement-confidentiel-rabat-189644.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Comptable - Comptabilité ivoirienne / SYSCOHADA (H/F) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "comptable - comptabilite ivoirienne syscohada hf|confidentiel|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "aecd893c2e7d00d3",
-      "title": "Commercial (H/F) - Secteur Logistique",
-      "company": "Crit",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Vente",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-commercial-hf---secteur-logistique-recrutement-crit-casablanca-189659.html",
-      "sourceId": "offre-emploi-commercial-hf---secteur-logistique-recrutement-crit-casablanca-189659.html",
-      "tags": [
-        "rekrute",
-        "crit",
-        "casablanca",
-        "vente"
-      ],
-      "ourSnippet": "Poste de Commercial (H/F) - Secteur Logistique a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "commercial hf - secteur logistique|crit|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "943c93612da1b1fc",
-      "title": "Stagiaire PFE Intelligence Artificielle & Automatisation des Processus RH",
-      "company": "Confidentiel",
-      "city": "Marrakech",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-pfe-intelligence-artificielle-automatisation-des-processus-rh-recrutement-confidentiel-marrakech-189658.html",
-      "sourceId": "offre-emploi-stagiaire-pfe-intelligence-artificielle-automatisation-des-processus-rh-recrutement-confidentiel-marrakech-189658.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "confidentiel",
-        "marrakech",
-        "general"
-      ],
-      "ourSnippet": "Poste de Stagiaire PFE Intelligence Artificielle & Automatisation des Processus RH a Marrakech. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stagiaire pfe intelligence artificielle automatisation des processus rh|confidentiel|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "7ccfb423963c45dc",
-      "title": "Commerciale terrain",
-      "company": "Mogesse Banking Solutions Mbs Marrakech Et",
-      "city": "Marrakech",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Vente",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-commerciale-terrain-recrutement-mogesse-banking-solutions---mbs-marrakech-et-region-189657.html",
-      "sourceId": "offre-emploi-commerciale-terrain-recrutement-mogesse-banking-solutions---mbs-marrakech-et-region-189657.html",
-      "tags": [
-        "rekrute",
-        "mogesse banking solutions mbs marrakech et",
-        "marrakech",
-        "vente"
-      ],
-      "ourSnippet": "Poste de Commerciale terrain a Marrakech. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "commerciale terrain|mogesse banking solutions mbs marrakech et|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "e04c280b120ab0f7",
-      "title": "Conseillers Commerciaux en Assurance – leads qualifiés – primes déplafonnées - Transport assuré",
-      "company": "Heomi",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillers-commerciaux-en-assurance-leads-qualifies-primes-deplafonnees---transport-assure-recrutement-heomi-casablanca-188284.html",
-      "sourceId": "offre-emploi-conseillers-commerciaux-en-assurance-leads-qualifies-primes-deplafonnees---transport-assure-recrutement-heomi-casablanca-188284.html",
-      "tags": [
-        "rekrute",
-        "heomi",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseillers Commerciaux en Assurance – leads qualifiés – primes déplafonnées - Transport assuré a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseillers commerciaux en assurance leads qualifies primes deplafonnees - transport assure|heomi|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "de4d00c5a319be1e",
-      "title": "Business Analyst Confirmé (H/ F)",
-      "company": "Confidentiel",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-business-analyst-confirme-h-f-recrutement-confidentiel-casablanca-189656.html",
-      "sourceId": "offre-emploi-business-analyst-confirme-h-f-recrutement-confidentiel-casablanca-189656.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Business Analyst Confirmé (H/ F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "business analyst confirme h f|confidentiel|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "3583523c308d4ebd",
-      "title": "STAGIAIRE Rh",
-      "company": "Confidentiel",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-stagiaire-rh-recrutement-confidentiel-casablanca-189655.html",
-      "sourceId": "offre-emploi-stagiaire-rh-recrutement-confidentiel-casablanca-189655.html",
-      "tags": [
-        "rekrute",
-        "stage",
-        "confidentiel",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de STAGIAIRE Rh a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "stagiaire rh|confidentiel|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "9c9f7b68b087fd08",
-      "title": "Business Analyst - Cible Inventaire (H/ F)",
-      "company": "Confidentiel",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-business-analyst---cible-inventaire-h-f-recrutement-confidentiel-casablanca-189654.html",
-      "sourceId": "offre-emploi-business-analyst---cible-inventaire-h-f-recrutement-confidentiel-casablanca-189654.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Business Analyst - Cible Inventaire (H/ F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "business analyst - cible inventaire h f|confidentiel|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "672a89a86bcd13cf",
-      "title": "Chargé expérience client et qualité",
-      "company": "Confidentiel",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-experience-client-et-qualite-recrutement-confidentiel-rabat-189653.html",
-      "sourceId": "offre-emploi-charge-experience-client-et-qualite-recrutement-confidentiel-rabat-189653.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Chargé expérience client et qualité a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "charge experience client et qualite|confidentiel|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "c3dc62977701ff9d",
-      "title": "Acheteur Technique Senior",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Skhirat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-acheteur-technique-senior-recrutement-groupe-labelvie---carrefour-skhirat-189652.html",
-      "sourceId": "offre-emploi-acheteur-technique-senior-recrutement-groupe-labelvie---carrefour-skhirat-189652.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "skhirat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Acheteur Technique Senior a Skhirat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "acheteur technique senior|groupe labelvie carrefour|skhirat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "bfc32303d38ccc9c",
-      "title": "Chef de Département Process, Méthodes et Performance",
-      "company": "Groupe Labelvie Carrefour",
-      "city": "Skhirat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-departement-process-methodes-et-performance-recrutement-groupe-labelvie---carrefour-skhirat-189651.html",
-      "sourceId": "offre-emploi-chef-de-departement-process-methodes-et-performance-recrutement-groupe-labelvie---carrefour-skhirat-189651.html",
-      "tags": [
-        "rekrute",
-        "groupe labelvie carrefour",
-        "skhirat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chef de Département Process, Méthodes et Performance a Skhirat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de departement process methodes et performance|groupe labelvie carrefour|skhirat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "dc2e95b6c68d1e09",
-      "title": "Responsable Groupe d'Agence",
-      "company": "Fondation Arrawaj",
-      "city": "Tanger",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-groupe-dagence-recrutement-fondation-arrawaj-tanger-189650.html",
-      "sourceId": "offre-emploi-responsable-groupe-dagence-recrutement-fondation-arrawaj-tanger-189650.html",
-      "tags": [
-        "rekrute",
-        "fondation arrawaj",
-        "tanger",
-        "general"
-      ],
-      "ourSnippet": "Poste de Responsable Groupe d'Agence a Tanger. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "responsable groupe dagence|fondation arrawaj|tanger",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "532f5aa6191d8a65",
-      "title": "Chef de Site H/F",
-      "company": "Meski Invest Riva Industries",
-      "city": "Khénifra",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-de-site-hf-recrutement-meski-invest---riva-industries-khenifra-189649.html",
-      "sourceId": "offre-emploi-chef-de-site-hf-recrutement-meski-invest---riva-industries-khenifra-189649.html",
-      "tags": [
-        "rekrute",
-        "meski invest riva industries",
-        "khenifra",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Chef de Site H/F a Khénifra. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef de site hf|meski invest riva industries|khenifra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "0c436f29cfae4993",
-      "title": "Chargé de Livraison",
-      "company": "Confidentiel",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-charge-de-livraison-recrutement-confidentiel-rabat-189648.html",
-      "sourceId": "offre-emploi-charge-de-livraison-recrutement-confidentiel-rabat-189648.html",
-      "tags": [
-        "rekrute",
-        "confidentiel",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chargé de Livraison a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "charge de livraison|confidentiel|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "c14b7d78d6207e64",
-      "title": "Lead Specialist",
-      "company": "Jameel Motors",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-lead-specialist-recrutement-jameel-motors-casablanca-188239.html",
-      "sourceId": "offre-emploi-lead-specialist-recrutement-jameel-motors-casablanca-188239.html",
-      "tags": [
-        "rekrute",
-        "jameel motors",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Lead Specialist a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "lead specialist|jameel motors|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "b83748ddf3ceb4fc",
-      "title": "Communication & Digital Specialist (Toyota)",
-      "company": "Jameel Motors",
-      "city": "Casablanca",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-communication-digital-specialist-toyota-recrutement-jameel-motors-casablanca-187152.html",
-      "sourceId": "offre-emploi-communication-digital-specialist-toyota-recrutement-jameel-motors-casablanca-187152.html",
-      "tags": [
-        "rekrute",
-        "jameel motors",
-        "casablanca",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Communication & Digital Specialist (Toyota) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "communication digital specialist toyota|jameel motors|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "a649ea7d93dd03ac",
-      "title": "Commercial(e) Terrain",
-      "company": "Meski Invest Riva Industries",
-      "city": "Ouarzazate",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "Vente",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-commerciale-terrain-recrutement-meski-invest---riva-industries-ouarzazate-189647.html",
-      "sourceId": "offre-emploi-commerciale-terrain-recrutement-meski-invest---riva-industries-ouarzazate-189647.html",
-      "tags": [
-        "rekrute",
-        "meski invest riva industries",
-        "ouarzazate",
-        "vente"
-      ],
-      "ourSnippet": "Poste de Commercial(e) Terrain a Ouarzazate. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "commerciale terrain|meski invest riva industries|ouarzazate",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "56a273545030a72a",
-      "title": "Onboarding Spécialiste Bilingue (FR/ENG) – Night Shift",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-onboarding-specialiste-bilingue-freng-night-shift-recrutement-marketing-call-center-rabat-189646.html",
-      "sourceId": "offre-emploi-onboarding-specialiste-bilingue-freng-night-shift-recrutement-marketing-call-center-rabat-189646.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Onboarding Spécialiste Bilingue (FR/ENG) – Night Shift a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "onboarding specialiste bilingue freng night shift|marketing call center|rabat",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "3c385415e83ddda2",
@@ -1441,7 +1558,7 @@
         ]
       },
       "dedupeKey": "german-speaking customer service advisor mf kenitra kenitra call it dev|call it dev|kenitra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "ac4fd3305967401e",
@@ -1468,7 +1585,7 @@
         ]
       },
       "dedupeKey": "german-speaking customer service advisor mf kenitra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "c001ab44d5714366",
@@ -1500,7 +1617,7 @@
         ]
       },
       "dedupeKey": "agent securite residence marrakech marrakech csrz syndic de copropriete|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "af3d0a7ca19d7b3e",
@@ -1532,7 +1649,7 @@
         ]
       },
       "dedupeKey": "agent securite residence marrakech marrakech csrz|csrz|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "9084e918e146e989",
@@ -1564,7 +1681,7 @@
         ]
       },
       "dedupeKey": "english-speaking customer service advisor mf kenitra kenitra call it dev|call it dev|kenitra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "e0035bfa911a819e",
@@ -1591,7 +1708,7 @@
         ]
       },
       "dedupeKey": "english-speaking customer service advisor mf kenitra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "45c0634114c28cc2",
@@ -1625,7 +1742,7 @@
         ]
       },
       "dedupeKey": "teleconseiller conseiller client francophone hf kenitra kenitra call it dev|call it dev|kenitra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "af6a0278eaa5f671",
@@ -1652,7 +1769,7 @@
         ]
       },
       "dedupeKey": "teleconseiller conseiller client francophone hf kenitra",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "661378d8b88a44c4",
@@ -1687,7 +1804,7 @@
         ]
       },
       "dedupeKey": "collaborateur comptable- stage preembauche casablanca synergie experts|synergie experts|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "faeeca05a616e5d0",
@@ -1718,66 +1835,7 @@
         ]
       },
       "dedupeKey": "collaborateur comptable- stage preembauche|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "644005ebde8c45d4",
-      "title": "Débutant la santé à distance – Tout le Maroc, Winerteam",
-      "company": "Winerteam",
-      "city": "Tout le Maroc",
-      "remote": "Unknown",
-      "category": "Sante",
-      "postedAt": "2026-12-14T14:59:22.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/debutant-la-sante-a-distance-casablanca-winerteam",
-      "sourceId": "debutant-la-sante-a-distance-casablanca-winerteam",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "tout le maroc",
-        "winerteam",
-        "sante"
-      ],
-      "ourSnippet": "Poste de Débutant la santé à distance – Tout le Maroc, Winerteam a Tout le Maroc. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "debutant la sante a distance tout le maroc winerteam|winerteam|tout le maroc",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "2cea89119770f51c",
-      "title": "Débutant la santé à distance",
-      "remote": "Unknown",
-      "category": "Sante",
-      "postedAt": "2026-12-14T14:59:22.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/debutant-la-sante-a-distance-casablanca-winerteam",
-      "sourceId": "debutant-la-sante-a-distance-casablanca-winerteam",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "sante"
-      ],
-      "ourSnippet": "Poste de Débutant la santé à distance au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 64,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "debutant la sante a distance",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "b4f148e2109fdfa2",
@@ -1810,41 +1868,7 @@
         ]
       },
       "dedupeKey": "femme de menage marrakech menabiliat sud|menabiliat sud|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "b83e6cb6f61992f2",
-      "title": "Technicien de laboratoire (Homme) – Marrakech, Menabiliat Sud",
-      "company": "Menabiliat Sud",
-      "city": "Marrakech",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-14T11:54:21.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/technicien-de-laboratoire-homme-marrakech-menabiliat-sud",
-      "sourceId": "technicien-de-laboratoire-homme-marrakech-menabiliat-sud",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "marrakech",
-        "menabiliat sud",
-        "technicien",
-        "technicien laboratoire",
-        "general"
-      ],
-      "ourSnippet": "Poste de Technicien de laboratoire (Homme) – Marrakech, Menabiliat Sud a Marrakech. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien de laboratoire homme marrakech menabiliat sud|menabiliat sud|marrakech",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "df8204b03534e746",
@@ -1871,7 +1895,7 @@
         ]
       },
       "dedupeKey": "femme de menage",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "e5ea760187b53c79",
@@ -1898,7 +1922,7 @@
         ]
       },
       "dedupeKey": "technicien de laboratoire homme",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "24c90d2b2107f148",
@@ -1925,7 +1949,7 @@
         ]
       },
       "dedupeKey": "magasinier -homme-",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "074996a7d5aa600c",
@@ -1952,7 +1976,7 @@
         ]
       },
       "dedupeKey": "assistante commerciale b2b cosmetique parapharmacie",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "5e09c8162a13cdfd",
@@ -1980,7 +2004,7 @@
         ]
       },
       "dedupeKey": "deleguee medicale en medecine esthetique hf cdi",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "7c94795d21577842",
@@ -2008,7 +2032,7 @@
         ]
       },
       "dedupeKey": "coordinatrice evenementielle isupmedical academy",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "4654d56184cce3a1",
@@ -2035,7 +2059,40 @@
         ]
       },
       "dedupeKey": "english-speaking customer advisor on night shift",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
+    },
+    {
+      "id": "fb28f000450d2c0e",
+      "title": "SPÉCIALISTES DATACENTER L1/L2 – Serveurs, Stockage & Réseaux (Freelance / Sous-traitance) CASA-TANGER-RABAT",
+      "company": "Stockage & Réseaux (Freelance / Sous-traitance) CASA-TANGER-RABAT",
+      "city": "Serveurs",
+      "contract": "Freelance",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2026-12-11T21:06:05.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/technicien-specialise-datacenter-l1-l2-serveurs-stockage-reseaux-freelance-sous-traitance-casa-tanger-rabat-tanger-code-9",
+      "sourceId": "technicien-specialise-datacenter-l1-l2-serveurs-stockage-reseaux-freelance-sous-traitance-casa-tanger-rabat-tanger-code-9",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "stockage reseaux freelance sous-traitance casa-tanger-rabat",
+        "serveurs",
+        "tech"
+      ],
+      "ourSnippet": "Poste de SPÉCIALISTES DATACENTER L1/L2 – Serveurs, Stockage & Réseaux (Freelance / Sous-traitance) CASA-TANGER-RABAT a Serveurs. Contrat Freelance. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 76,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "specialistes datacenter l1l2 serveurs stockage reseaux freelance sous-traitance casa-tanger-rabat|stockage reseaux freelance sous-traitance casa-tanger-rabat|serveurs",
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "1b66d461f7846d47",
@@ -2062,7 +2119,7 @@
         ]
       },
       "dedupeKey": "receptionniste hf",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "168b5f9da2335501",
@@ -2089,7 +2146,7 @@
         ]
       },
       "dedupeKey": "techncien maintenance electromecanicien",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "e6d7703b67124e29",
@@ -2116,65 +2173,7 @@
         ]
       },
       "dedupeKey": "declarant en douane",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "8650dfc250d1b55c",
-      "title": "Cuisiniers, Aide Cuisiniers, Femmes de ménage, Serveurs et jardiniers",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T15:25:47.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/cuisiniers-aide-cuisiniers-femmes-de-menage-serveurs-et-jardiniers-essaouira-auberge-maison-eddihi-a-essaouira",
-      "sourceId": "cuisiniers-aide-cuisiniers-femmes-de-menage-serveurs-et-jardiniers-essaouira-auberge-maison-eddihi-a-essaouira",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "general"
-      ],
-      "ourSnippet": "Poste de Cuisiniers, Aide Cuisiniers, Femmes de ménage, Serveurs et jardiniers au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 64,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "cuisiniers aide cuisiniers femmes de menage serveurs et jardiniers",
-      "createdAt": "2026-12-16T01:04:29.413Z"
-    },
-    {
-      "id": "9985e80f4ec08b35",
-      "title": "Télévendeur B2B expérimenté (H/F)",
-      "city": "Casablanca",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-08T12:58:37.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/televendeur-b2b-experimente-h-f-casablanca-hatelya",
-      "sourceId": "televendeur-b2b-experimente-h-f-casablanca-hatelya",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Télévendeur B2B expérimenté (H/F) a Casablanca. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 66,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "televendeur b2b experimente hf|casablanca",
-      "createdAt": "2026-12-16T01:04:29.413Z"
+      "createdAt": "2026-12-16T15:55:55.378Z"
     },
     {
       "id": "9f6900301d3fe921",
