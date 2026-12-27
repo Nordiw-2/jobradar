@@ -1,7 +1,105 @@
 {
-  "updatedAt": "2026-12-26T11:37:48.278Z",
+  "updatedAt": "2026-12-27T11:44:23.966Z",
   "total": 81,
   "jobs": [
+    {
+      "id": "3ace159b1ad83c46",
+      "title": "Assistant(e) Administrative",
+      "company": "Manpower Agences",
+      "city": "Casablanca",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-26T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-assistante-administrative-recrutement-manpower-agences-casablanca-190011.html",
+      "sourceId": "offre-emploi-assistante-administrative-recrutement-manpower-agences-casablanca-190011.html",
+      "tags": [
+        "rekrute",
+        "manpower agences",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Assistant(e) Administrative a Casablanca. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "assistante administrative|manpower agences|casablanca",
+      "createdAt": "2026-12-27T11:44:23.966Z"
+    },
+    {
+      "id": "cbb60caaac6ac682",
+      "title": "Chargés de sourcing en recrutement (H/F)",
+      "company": "Hf Recrutement Hp Search",
+      "city": "Casablanca",
+      "contract": "CDD",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-26T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-charges-de-sourcing-en-recrutement-hf-recrutement-hp-search-casablanca-189970.html",
+      "sourceId": "offre-emploi-charges-de-sourcing-en-recrutement-hf-recrutement-hp-search-casablanca-189970.html",
+      "tags": [
+        "rekrute",
+        "hf recrutement hp search",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargés de sourcing en recrutement (H/F) a Casablanca. Contrat CDD. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "charges de sourcing en recrutement hf|hf recrutement hp search|casablanca",
+      "createdAt": "2026-12-27T11:44:23.966Z"
+    },
+    {
+      "id": "e4a0c15f70edb4ac",
+      "title": "Responsable prospection - Rabat",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-26T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-prospection---rabat-recrutement-groupe-labelvie---carrefour-rabat-190010.html",
+      "sourceId": "offre-emploi-responsable-prospection---rabat-recrutement-groupe-labelvie---carrefour-rabat-190010.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable prospection - Rabat a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable prospection - rabat|groupe labelvie carrefour|rabat",
+      "createdAt": "2026-12-27T11:44:23.966Z"
+    },
     {
       "id": "71a1fde3c72d2cb6",
       "title": "Ingénieur(e) Études et Exploitation Minière – Open Pit (H/F) – Khouribga, PROCANEQ MAROC",
@@ -34,7 +132,7 @@
         ]
       },
       "dedupeKey": "ingenieure etudes et exploitation miniere open pit hf khouribga procaneq maroc|procaneq maroc|khouribga",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "5fe55952b7c9a086",
@@ -61,7 +159,7 @@
         ]
       },
       "dedupeKey": "ingenieure etudes et exploitation miniere open pit hf",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "5ab590066b66a51c",
@@ -94,7 +192,7 @@
         ]
       },
       "dedupeKey": "agent comptable fournisseurs casablanca ecu worldwide morocco|ecu worldwide morocco|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "4ab3a63dbe28618f",
@@ -121,7 +219,7 @@
         ]
       },
       "dedupeKey": "agent comptable fournisseurs",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "560cb06834c72709",
@@ -157,7 +255,7 @@
         ]
       },
       "dedupeKey": "technicien electromecanicien sav rabat rabat carrefour medical|carrefour medical|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "b18f23cfaa4a7c8d",
@@ -187,7 +285,7 @@
         ]
       },
       "dedupeKey": "technicien electromecanicien sav rabat|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "f591194b860e46ae",
@@ -221,7 +319,7 @@
         ]
       },
       "dedupeKey": "commercial ou commerciale rabat agdal rabat carrefour medical|carrefour medical|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "c132b878462b6f53",
@@ -251,7 +349,7 @@
         ]
       },
       "dedupeKey": "commercial ou commerciale rabat agdal|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "8cd06719732f5f76",
@@ -284,7 +382,7 @@
         ]
       },
       "dedupeKey": "chargee dadministration du personnel hf|confidentiel|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "66c95f29bbd3872b",
@@ -317,7 +415,7 @@
         ]
       },
       "dedupeKey": "gestionnaire de paie - hf|azura group|inchaden",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "2eb38c09e444924e",
@@ -350,7 +448,7 @@
         ]
       },
       "dedupeKey": "cheffe de produit solution soprano fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "e5371338cef69279",
@@ -383,7 +481,7 @@
         ]
       },
       "dedupeKey": "concepteur 3d agencement commercial|bricoma|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "cf7e1a57ba483a01",
@@ -416,7 +514,7 @@
         ]
       },
       "dedupeKey": "expert fonctionnel transverse fh|sofrecom maroc|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "0e817b80ce5897a9",
@@ -449,7 +547,7 @@
         ]
       },
       "dedupeKey": "product owner fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "949032733acb9f45",
@@ -482,7 +580,7 @@
         ]
       },
       "dedupeKey": "electromecanicien - hf|azura group|inchaden",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "18c4a6ed7ef810f1",
@@ -515,7 +613,7 @@
         ]
       },
       "dedupeKey": "scrum master fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "ea84a13b3be47818",
@@ -548,7 +646,7 @@
         ]
       },
       "dedupeKey": "chef dagence|fondation arrawaj|laayoune",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "a959f2bad538ef89",
@@ -581,7 +679,7 @@
         ]
       },
       "dedupeKey": "chef dagence|fondation arrawaj|fes",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "b724b8344846641a",
@@ -614,7 +712,7 @@
         ]
       },
       "dedupeKey": "senior backend developer fh|sofrecom maroc rabat|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "d302fd1ceea59257",
@@ -647,7 +745,7 @@
         ]
       },
       "dedupeKey": "concepteur developpeur frontend - react nextjs fh|sofrecom maroc rabat|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "d3dae503acde666f",
@@ -680,7 +778,7 @@
         ]
       },
       "dedupeKey": "ingenieur systeme virtualisation et cloud fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "773c90a609762478",
@@ -713,7 +811,7 @@
         ]
       },
       "dedupeKey": "responsable ressources humaines tunis tunisie|confidentiel|tunis",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "1f78c95a14848700",
@@ -746,7 +844,7 @@
         ]
       },
       "dedupeKey": "pilote solutions dautomatisation des reseaux et ia fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "c9123f64d7f76a2f",
@@ -779,7 +877,7 @@
         ]
       },
       "dedupeKey": "approvisionneur senior|groupe labelvie carrefour|skhirat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "9b7dbd90f96318e3",
@@ -812,7 +910,7 @@
         ]
       },
       "dedupeKey": "integrateur python backend fh|sofrecom maroc|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "fbbc43ba9f8ad110",
@@ -845,7 +943,7 @@
         ]
       },
       "dedupeKey": "analyst it helpdesk multilingue|aishore|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "deab6faa9053d52d",
@@ -878,7 +976,7 @@
         ]
       },
       "dedupeKey": "charge du support groupe|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "e74fb200d25452c4",
@@ -911,7 +1009,7 @@
         ]
       },
       "dedupeKey": "responsable appronnement sourcing it|groupe labelvie carrefour|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "eaf730e5b823a062",
@@ -944,7 +1042,7 @@
         ]
       },
       "dedupeKey": "coordinateur logistique hf bouskoura|crit|bouskoura",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "5c1a3fbfeba70950",
@@ -977,7 +1075,7 @@
         ]
       },
       "dedupeKey": "dermo-conseillere ou beauty advisor sahel tunisie|districosm|sahel",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "d10d19c5b4e018aa",
@@ -1010,7 +1108,7 @@
         ]
       },
       "dedupeKey": "consultant senior basware|capgemini|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "c70763980a947d24",
@@ -1043,7 +1141,7 @@
         ]
       },
       "dedupeKey": "basware p2p sap support|capgemini|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "c0f4efddd12b87d8",
@@ -1076,7 +1174,7 @@
         ]
       },
       "dedupeKey": "data ingenieur|cdg developpement|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "4e1925636a0b49f9",
@@ -1109,7 +1207,7 @@
         ]
       },
       "dedupeKey": "technicien ev bus|hyundai global engines|marrakech",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "70fae9bccdbb664d",
@@ -1142,7 +1240,7 @@
         ]
       },
       "dedupeKey": "charge de developpement immobilier|auto hall|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "cb93ed7744ce969a",
@@ -1173,7 +1271,7 @@
         ]
       },
       "dedupeKey": "conseiller commercial denza|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "42e720102de7e338",
@@ -1206,7 +1304,7 @@
         ]
       },
       "dedupeKey": "responsable dactivite production|domino hr morocco ain|ain harrouda",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "531091dd6b6ab8b1",
@@ -1239,7 +1337,7 @@
         ]
       },
       "dedupeKey": "senior legal manager immobilier developpement hf|mcdonalds maroc|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "7411442c5e1add20",
@@ -1272,7 +1370,7 @@
         ]
       },
       "dedupeKey": "achat back office|akkodis maroc|tanger",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "2dc07ef2dfa09068",
@@ -1305,7 +1403,7 @@
         ]
       },
       "dedupeKey": "chef de division systemes reseaux et securite hf|fmps fondation marocaine du prescolaire|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "38239cb32924cdd6",
@@ -1338,7 +1436,40 @@
         ]
       },
       "dedupeKey": "consultant formationtraining consultant hf|mcdonalds maroc|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
+    },
+    {
+      "id": "f9cbe72df1f04c93",
+      "title": "Chargé(e) des Services Généraux RH",
+      "company": "Confidentiel",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-25T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-chargee-des-services-generaux-rh-recrutement-confidentiel-casablanca-187808.html",
+      "sourceId": "offre-emploi-chargee-des-services-generaux-rh-recrutement-confidentiel-casablanca-187808.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Chargé(e) des Services Généraux RH a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chargee des services generaux rh|confidentiel|casablanca",
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "9f0e896e874a0164",
@@ -1371,7 +1502,7 @@
         ]
       },
       "dedupeKey": "directeur organisation tunis tunisie|confidentiel|tunis",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "6b32ead70cf911f9",
@@ -1404,7 +1535,7 @@
         ]
       },
       "dedupeKey": "chauffeur experimente|confidentiel|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "de2dc9e97f532298",
@@ -1437,7 +1568,7 @@
         ]
       },
       "dedupeKey": "manager moa tunis tunisie|confidentiel|tunis",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "2231a6478b2cf50f",
@@ -1469,7 +1600,7 @@
         ]
       },
       "dedupeKey": "technical support kenitra kenitra call it dev|call it dev|kenitra",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "0f309ac7212f5450",
@@ -1496,7 +1627,7 @@
         ]
       },
       "dedupeKey": "technical support kenitra",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "b5bd54ed62d19938",
@@ -1528,7 +1659,7 @@
         ]
       },
       "dedupeKey": "nous recherchons notre future ambassadrice daccueil premium a casablanca casablanca carspremuim|carspremuim|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "031fa5d63dd26d55",
@@ -1558,139 +1689,7 @@
         ]
       },
       "dedupeKey": "nous recherchons notre future ambassadrice daccueil premium a casablanca|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
-    },
-    {
-      "id": "2cab803d1a735bb9",
-      "title": "Design Release Engineer",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "5+",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-design-release-engineer-recrutement-alten-maroc-rabat-189982.html",
-      "sourceId": "offre-emploi-design-release-engineer-recrutement-alten-maroc-rabat-189982.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Design Release Engineer a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "design release engineer|alten maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
-    },
-    {
-      "id": "993452625c498ec2",
-      "title": "Chef d'Agence",
-      "company": "Fondation Arrawaj",
-      "city": "Tiflet",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-chef-dagence-recrutement-fondation-arrawaj-tiflet-189981.html",
-      "sourceId": "offre-emploi-chef-dagence-recrutement-fondation-arrawaj-tiflet-189981.html",
-      "tags": [
-        "rekrute",
-        "fondation arrawaj",
-        "tiflet",
-        "general"
-      ],
-      "ourSnippet": "Poste de Chef d'Agence a Tiflet. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "chef dagence|fondation arrawaj|tiflet",
-      "createdAt": "2026-12-26T11:37:48.278Z"
-    },
-    {
-      "id": "b8022587f72fdb7a",
-      "title": "Contrôleur(se) de gestion ((F/H))",
-      "company": "Sofrecom Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "3-5",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-controleurse-de-gestion-fh-recrutement-sofrecom-maroc-rabat-189980.html",
-      "sourceId": "offre-emploi-controleurse-de-gestion-fh-recrutement-sofrecom-maroc-rabat-189980.html",
-      "tags": [
-        "rekrute",
-        "sofrecom maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Contrôleur(se) de gestion ((F/H)) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "controleurse de gestion fh|sofrecom maroc|rabat",
-      "createdAt": "2026-12-26T11:37:48.278Z"
-    },
-    {
-      "id": "54ab1dfc508cc092",
-      "title": "Adjoint(e) du Responsable RH - Exxelia Maroc",
-      "company": "Domino Hr Morocco",
-      "city": "Mohammedia",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-24T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-adjointe-du-responsable-rh---exxelia-maroc-recrutement-domino-hr-morocco-mohammedia-189979.html",
-      "sourceId": "offre-emploi-adjointe-du-responsable-rh---exxelia-maroc-recrutement-domino-hr-morocco-mohammedia-189979.html",
-      "tags": [
-        "rekrute",
-        "domino hr morocco",
-        "mohammedia",
-        "general"
-      ],
-      "ourSnippet": "Poste de Adjoint(e) du Responsable RH - Exxelia Maroc a Mohammedia. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "adjointe du responsable rh - exxelia maroc|domino hr morocco|mohammedia",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "d017b50fb4fc00ec",
@@ -1724,7 +1723,7 @@
         ]
       },
       "dedupeKey": "community manager route de mediouna casablanca mall zellij distribution|mall zellij distribution|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "2f13fb00f6fc6942",
@@ -1751,7 +1750,7 @@
         ]
       },
       "dedupeKey": "community manager route de mediouna",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "719503bfcf901971",
@@ -1784,7 +1783,7 @@
         ]
       },
       "dedupeKey": "warehouse manager el jadida talents partners|talents partners|el jadida",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "ca86c249a65a8c47",
@@ -1811,7 +1810,7 @@
         ]
       },
       "dedupeKey": "warehouse manager",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "a1e473e2e36a7621",
@@ -1844,7 +1843,7 @@
         ]
       },
       "dedupeKey": "chargee de conciergerie et relation client tanger cozy home|cozy home|tanger",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "7f0a021268cc3283",
@@ -1876,7 +1875,7 @@
         ]
       },
       "dedupeKey": "chargee de conciergerie et relation client|conciergerie et agence immobiliere operant sur tanger et marrakech 90 logements|tanger",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "72854bc0e3a705f3",
@@ -1908,7 +1907,7 @@
         ]
       },
       "dedupeKey": "chargee de back-office casablanca global gms agency|global gms agency|casablanca",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "9116724dbc059893",
@@ -1935,7 +1934,7 @@
         ]
       },
       "dedupeKey": "chargee de back-office",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "a743007f35418179",
@@ -1962,7 +1961,7 @@
         ]
       },
       "dedupeKey": "conseillerere clientele germanophone kenitra",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "ac8f47c139e4dcd7",
@@ -1989,7 +1988,7 @@
         ]
       },
       "dedupeKey": "femme de menage",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "ed910ba166095ceb",
@@ -2016,7 +2015,7 @@
         ]
       },
       "dedupeKey": "responsable flux logistiques",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "e9d387e54a05dc90",
@@ -2043,7 +2042,7 @@
         ]
       },
       "dedupeKey": "service client",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "49f34c7169484e47",
@@ -2075,7 +2074,7 @@
         ]
       },
       "dedupeKey": "commercial b2b independant fh logiciel saas maroc 100 a distance|100 a distance|maroc",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "969e2066b05ae79d",
@@ -2103,7 +2102,7 @@
         ]
       },
       "dedupeKey": "technicien laboratoire chimie inorganique",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "2682f8c8c280af05",
@@ -2131,7 +2130,7 @@
         ]
       },
       "dedupeKey": "technicien de laboratoire chimie organique",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "723eb605bd7bf6a2",
@@ -2159,7 +2158,7 @@
         ]
       },
       "dedupeKey": "agent administratif et commercial",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "28c08dfd49cb927d",
@@ -2186,7 +2185,7 @@
         ]
       },
       "dedupeKey": "graphiste a distance amazon packaging creation de marque temps plein",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "60705545f69c06af",
@@ -2213,7 +2212,7 @@
         ]
       },
       "dedupeKey": "agent commercial",
-      "createdAt": "2026-12-26T11:37:48.278Z"
+      "createdAt": "2026-12-27T11:44:23.966Z"
     },
     {
       "id": "9f6900301d3fe921",
