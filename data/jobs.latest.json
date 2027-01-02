@@ -1,7 +1,514 @@
 {
-  "updatedAt": "2027-01-01T13:35:08.513Z",
+  "updatedAt": "2027-01-02T12:07:35.419Z",
   "total": 81,
   "jobs": [
+    {
+      "id": "796db3428bf6d7a1",
+      "title": "TECHNICIEN THERMIQUE INDUSTRIELLE – Skhirat, GLOBE RH",
+      "company": "GLOBE RH",
+      "city": "Skhirat",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:26:07.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/technicien-thermique-industrielle-skhirat-globe-rh",
+      "sourceId": "technicien-thermique-industrielle-skhirat-globe-rh",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "globe rh",
+        "skhirat",
+        "technicien",
+        "technicien thermique",
+        "general"
+      ],
+      "ourSnippet": "Poste de TECHNICIEN THERMIQUE INDUSTRIELLE – Skhirat, GLOBE RH a Skhirat. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technicien thermique industrielle skhirat globe rh|globe rh|skhirat",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "6e4ca371f16caf12",
+      "title": "TECHNICIEN THERMIQUE INDUSTRIELLE",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:26:07.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/technicien-thermique-industrielle-skhirat-globe-rh",
+      "sourceId": "technicien-thermique-industrielle-skhirat-globe-rh",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "general"
+      ],
+      "ourSnippet": "Poste de TECHNICIEN THERMIQUE INDUSTRIELLE au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technicien thermique industrielle",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "313559a2136b9c9d",
+      "title": "TECHNICIEN FRIGORISTE INDUSTRIEL – Skhirat, GLOBE RH",
+      "company": "GLOBE RH",
+      "city": "Skhirat",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:26:05.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/technicien-frigoriste-industriel-skhirat-globe-rh",
+      "sourceId": "technicien-frigoriste-industriel-skhirat-globe-rh",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "frigoriste",
+        "globe rh",
+        "skhirat",
+        "technicien",
+        "technicien frigoriste",
+        "general"
+      ],
+      "ourSnippet": "Poste de TECHNICIEN FRIGORISTE INDUSTRIEL – Skhirat, GLOBE RH a Skhirat. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technicien frigoriste industriel skhirat globe rh|globe rh|skhirat",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "91bd15b17465d42e",
+      "title": "TECHNICIEN FRIGORISTE INDUSTRIEL",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:26:05.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/technicien-frigoriste-industriel-skhirat-globe-rh",
+      "sourceId": "technicien-frigoriste-industriel-skhirat-globe-rh",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "general"
+      ],
+      "ourSnippet": "Poste de TECHNICIEN FRIGORISTE INDUSTRIEL au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "technicien frigoriste industriel",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "34d243ad2c51e7b8",
+      "title": "JUNIOR ACCOUNTANT – ANGLOPHONE – Casablanca, GLOBE RH",
+      "company": "GLOBE RH",
+      "city": "Casablanca",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:26:02.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/junior-accountant-anglophone-casablanca-globe-rh",
+      "sourceId": "junior-accountant-anglophone-casablanca-globe-rh",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "casablanca",
+        "globe rh",
+        "general"
+      ],
+      "ourSnippet": "Poste de JUNIOR ACCOUNTANT – ANGLOPHONE – Casablanca, GLOBE RH a Casablanca. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "junior accountant anglophone casablanca globe rh|globe rh|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "8185cccc939b7d79",
+      "title": "JUNIOR ACCOUNTANT – ANGLOPHONE",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:26:02.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/junior-accountant-anglophone-casablanca-globe-rh",
+      "sourceId": "junior-accountant-anglophone-casablanca-globe-rh",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "general"
+      ],
+      "ourSnippet": "Poste de JUNIOR ACCOUNTANT – ANGLOPHONE au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 64,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "junior accountant anglophone",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "2c7d5c5ffbd10a75",
+      "title": "CONTROLE DE QUALITE – Casablanca, SN MARCO",
+      "company": "SN MARCO",
+      "city": "Casablanca",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2027-01-02T11:26:00.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/controle-de-qualite-casablanca-sn-marco",
+      "sourceId": "controle-de-qualite-casablanca-sn-marco",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "casablanca",
+        "sn marco",
+        "tech"
+      ],
+      "ourSnippet": "Poste de CONTROLE DE QUALITE – Casablanca, SN MARCO a Casablanca. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "controle de qualite casablanca sn marco|sn marco|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "ed0d65585e3e371e",
+      "title": "CONTROLE DE QUALITE",
+      "city": "Casablanca",
+      "remote": "Unknown",
+      "category": "Tech",
+      "postedAt": "2027-01-02T11:26:00.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/controle-de-qualite-casablanca-sn-marco",
+      "sourceId": "controle-de-qualite-casablanca-sn-marco",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "casablanca",
+        "tech"
+      ],
+      "ourSnippet": "Poste de CONTROLE DE QUALITE a Casablanca. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 66,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "controle de qualite|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "347be89320edf3bb",
+      "title": "CHEF DE CHAINE-CONFECTION TEXTILE – Casablanca, SN MARCO",
+      "company": "SN MARCO",
+      "city": "Casablanca",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:25:57.000Z",
+      "source": "EMPLOI_MAROC",
+      "sourceUrl": "https://www.emplois.co/chef-de-chaine-confection-textile-casablanca-sn-marco",
+      "sourceId": "chef-de-chaine-confection-textile-casablanca-sn-marco",
+      "tags": [
+        "emploi-maroc",
+        "rss",
+        "casablanca",
+        "sn marco",
+        "general"
+      ],
+      "ourSnippet": "Poste de CHEF DE CHAINE-CONFECTION TEXTILE – Casablanca, SN MARCO a Casablanca. Consulte l'annonce et postule via la source (Emplois.co).",
+      "trust": {
+        "level": "Verified",
+        "score": 84,
+        "reasons": [
+          "Plateforme emploi marocaine",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chef de chaine-confection textile casablanca sn marco|sn marco|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "e2b23a0e2803c897",
+      "title": "CHEF DE CHAINE-CONFECTION TEXTILE",
+      "city": "Casablanca",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T11:25:57.000Z",
+      "source": "OFFRES_EMPLOI",
+      "sourceUrl": "https://www.emplois.co/chef-de-chaine-confection-textile-casablanca-sn-marco",
+      "sourceId": "chef-de-chaine-confection-textile-casablanca-sn-marco",
+      "tags": [
+        "offres-emploi",
+        "rss",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de CHEF DE CHAINE-CONFECTION TEXTILE a Casablanca. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
+      "trust": {
+        "level": "Verified",
+        "score": 66,
+        "reasons": [
+          "Moteur emploi aggregateur",
+          "Entreprise absente",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "chef de chaine-confection textile|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "54cfb22f951e65c2",
+      "title": "Ingénieur Travaux Génie Civil (H/F)",
+      "company": "Confidentiel Tout Le",
+      "city": "Tout le Maroc",
+      "contract": "CDI",
+      "experience": "0",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-ingenieur-travaux-genie-civil-hf-recrutement-confidentiel-tout-le-maroc-190179.html",
+      "sourceId": "offre-emploi-ingenieur-travaux-genie-civil-hf-recrutement-confidentiel-tout-le-maroc-190179.html",
+      "tags": [
+        "rekrute",
+        "confidentiel tout le",
+        "tout le maroc",
+        "general"
+      ],
+      "ourSnippet": "Poste de Ingénieur Travaux Génie Civil (H/F) a Tout le Maroc. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "ingenieur travaux genie civil hf|confidentiel tout le|tout le maroc",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "ae880c0f59503e8c",
+      "title": "Responsable des Ressources Humaines (H/F)",
+      "company": "Confidentiel",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-02T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-des-ressources-humaines-hf-recrutement-confidentiel-casablanca-190178.html",
+      "sourceId": "offre-emploi-responsable-des-ressources-humaines-hf-recrutement-confidentiel-casablanca-190178.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable des Ressources Humaines (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable des ressources humaines hf|confidentiel|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "a5768a288362f8b9",
+      "title": "Responsable Commercial (H/F)",
+      "company": "Confidentiel",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "Vente",
+      "postedAt": "2027-01-02T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-commercial-hf-recrutement-confidentiel-casablanca-190177.html",
+      "sourceId": "offre-emploi-responsable-commercial-hf-recrutement-confidentiel-casablanca-190177.html",
+      "tags": [
+        "rekrute",
+        "confidentiel",
+        "casablanca",
+        "vente"
+      ],
+      "ourSnippet": "Poste de Responsable Commercial (H/F) a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable commercial hf|confidentiel|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "c178436cac9e191c",
+      "title": "Responsable CRM",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-01T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-crm-recrutement-groupe-labelvie---carrefour-casablanca-190176.html",
+      "sourceId": "offre-emploi-responsable-crm-recrutement-groupe-labelvie---carrefour-casablanca-190176.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable CRM a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable crm|groupe labelvie carrefour|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "fe9c557c145747d0",
+      "title": "Responsable Merchandising",
+      "company": "Groupe Labelvie Carrefour",
+      "city": "Casablanca",
+      "contract": "CDI",
+      "experience": "3-5",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-01T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-responsable-merchandising-recrutement-groupe-labelvie---carrefour-casablanca-190175.html",
+      "sourceId": "offre-emploi-responsable-merchandising-recrutement-groupe-labelvie---carrefour-casablanca-190175.html",
+      "tags": [
+        "rekrute",
+        "groupe labelvie carrefour",
+        "casablanca",
+        "general"
+      ],
+      "ourSnippet": "Poste de Responsable Merchandising a Casablanca. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "responsable merchandising|groupe labelvie carrefour|casablanca",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "f0fa066f883d88a2",
+      "title": "Conseillers commerciaux FR B2B - 6 000 DH net + primes déplafonnées - CDI",
+      "company": "Marketing Call Center",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "0",
+      "salary": "000 DH",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2027-01-01T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillers-commerciaux-fr-b2b---6-000-dh-net-primes-deplafonnees---cdi-recrutement-marketing-call-center-rabat-190174.html",
+      "sourceId": "offre-emploi-conseillers-commerciaux-fr-b2b---6-000-dh-net-primes-deplafonnees---cdi-recrutement-marketing-call-center-rabat-190174.html",
+      "tags": [
+        "rekrute",
+        "marketing call center",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de Conseillers commerciaux FR B2B - 6 000 DH net + primes déplafonnées - CDI a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "conseillers commerciaux fr b2b - 6 000 dh net primes deplafonnees - cdi|marketing call center|rabat",
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
     {
       "id": "08cb90ac528a22dc",
       "title": "Responsable SST",
@@ -33,7 +540,7 @@
         ]
       },
       "dedupeKey": "responsable sst|ingelec|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "22ca7bd494277acf",
@@ -66,7 +573,7 @@
         ]
       },
       "dedupeKey": "receptionniste medicale casablanca casablanca clinique|clinique|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "4f312a45c0e9282b",
@@ -96,7 +603,7 @@
         ]
       },
       "dedupeKey": "receptionniste medicale casablanca|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "9a5a2fc1b6c7cbda",
@@ -128,7 +635,7 @@
         ]
       },
       "dedupeKey": "nous recrutons une ambassadrice daccueil premium a casablanca casablanca mc luxury cars|mc luxury cars|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "bff5329e015cf17e",
@@ -158,7 +665,7 @@
         ]
       },
       "dedupeKey": "nous recrutons une ambassadrice daccueil premium a casablanca|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "34202d5b758e1bbb",
@@ -196,7 +703,7 @@
         ]
       },
       "dedupeKey": "assistante commerciale btob casablanca nouvelle pharmac|nouvelle pharmac|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "ca2b92fb4e2b8127",
@@ -228,7 +735,7 @@
         ]
       },
       "dedupeKey": "assistante commerciale btob|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "b575cc145011ac24",
@@ -261,40 +768,7 @@
         ]
       },
       "dedupeKey": "ingenieur conception integration mecanique hf|alten maroc|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "e9f071946fc10daf",
-      "title": "System Engineer (Railway Engineer)",
-      "company": "Alten Maroc",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-system-engineer-railway-engineer-recrutement-alten-maroc-rabat-190171.html",
-      "sourceId": "offre-emploi-system-engineer-railway-engineer-recrutement-alten-maroc-rabat-190171.html",
-      "tags": [
-        "rekrute",
-        "alten maroc",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de System Engineer (Railway Engineer) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "system engineer railway engineer|alten maroc|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "a6c06a1eb37aef82",
@@ -327,7 +801,40 @@
         ]
       },
       "dedupeKey": "conseiller clientele bilingue|cnexia|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
+    },
+    {
+      "id": "e9f071946fc10daf",
+      "title": "System Engineer (Railway Engineer)",
+      "company": "Alten Maroc",
+      "city": "Rabat",
+      "contract": "CDI",
+      "experience": "1-3",
+      "remote": "Unknown",
+      "category": "General",
+      "postedAt": "2026-12-31T00:00:00.000Z",
+      "source": "REKRUTE",
+      "sourceUrl": "https://www.rekrute.com/offre-emploi-system-engineer-railway-engineer-recrutement-alten-maroc-rabat-190171.html",
+      "sourceId": "offre-emploi-system-engineer-railway-engineer-recrutement-alten-maroc-rabat-190171.html",
+      "tags": [
+        "rekrute",
+        "alten maroc",
+        "rabat",
+        "general"
+      ],
+      "ourSnippet": "Poste de System Engineer (Railway Engineer) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
+      "trust": {
+        "level": "Verified",
+        "score": 89,
+        "reasons": [
+          "Plateforme recrutement reputee",
+          "Entreprise renseignee",
+          "Ville precise",
+          "Date publiee"
+        ]
+      },
+      "dedupeKey": "system engineer railway engineer|alten maroc|rabat",
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "c1a4118f93ae11e1",
@@ -360,7 +867,7 @@
         ]
       },
       "dedupeKey": "control command engineer ferroviaire|alten maroc|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "d4bdf374717ac743",
@@ -393,7 +900,7 @@
         ]
       },
       "dedupeKey": "conseillers de vente e-chat bilingue fren|cnexia|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "592a6bfbd36b57c0",
@@ -427,7 +934,7 @@
         ]
       },
       "dedupeKey": "chargee de facturation stage pre-embauche|meski invest riva industries|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "c0c27f56dc48950e",
@@ -459,7 +966,7 @@
         ]
       },
       "dedupeKey": "assistante recrutement hf interim|hf interim recrutement cac centrale automobile cherifienne|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "de4686e428d9b71f",
@@ -492,7 +999,7 @@
         ]
       },
       "dedupeKey": "assistant support et assistance technique|groupe smeia|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "b2a6ba202909881a",
@@ -525,7 +1032,7 @@
         ]
       },
       "dedupeKey": "conseiller commerciale vo hf|auto hall|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "3fc7cc7c9027e45c",
@@ -558,7 +1065,7 @@
         ]
       },
       "dedupeKey": "chef de departement innovation|groupe labelvie carrefour|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "7f1b65c156cb5335",
@@ -591,7 +1098,7 @@
         ]
       },
       "dedupeKey": "ingenieure etudes epuration|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "983180e65212e945",
@@ -625,7 +1132,7 @@
         ]
       },
       "dedupeKey": "stage pre-embauche agent bureau dordre|akdital|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "e79ce54c71ad4120",
@@ -658,7 +1165,7 @@
         ]
       },
       "dedupeKey": "comptable immobilier|confidentiel|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "782ccf0cf7e21cfc",
@@ -691,7 +1198,7 @@
         ]
       },
       "dedupeKey": "consultant technique oracle ebs business analyst hf|jameel motors|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "27c323b0f6a72a3f",
@@ -724,7 +1231,7 @@
         ]
       },
       "dedupeKey": "business development export|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "7a0e01ff395dade2",
@@ -757,7 +1264,7 @@
         ]
       },
       "dedupeKey": "directeurtrice|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "cbbad9f0224fabf7",
@@ -790,7 +1297,7 @@
         ]
       },
       "dedupeKey": "cadre comptable|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "e4c94511782151c4",
@@ -823,7 +1330,7 @@
         ]
       },
       "dedupeKey": "cadre comptable senior|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "72bc686e09b48355",
@@ -856,7 +1363,7 @@
         ]
       },
       "dedupeKey": "support administratif|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "7474bbe9be85c5e6",
@@ -889,7 +1396,7 @@
         ]
       },
       "dedupeKey": "coursier chauffeur|cid sala al|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "3ac261ed1b685dc5",
@@ -922,7 +1429,7 @@
         ]
       },
       "dedupeKey": "technicienne en ressources en eau|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "46d37fa353e80bc5",
@@ -955,7 +1462,7 @@
         ]
       },
       "dedupeKey": "technicienne planification et mobilite barrages|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "64bb4a94f6fc51ca",
@@ -988,7 +1495,7 @@
         ]
       },
       "dedupeKey": "ingenieure geologue geotechnicienne|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "211e82185facf1ba",
@@ -1021,7 +1528,7 @@
         ]
       },
       "dedupeKey": "ingenieure hydraulicienne|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "62b01e48d70ed3b4",
@@ -1054,7 +1561,7 @@
         ]
       },
       "dedupeKey": "technicienne barrages|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "fda4e1c696166673",
@@ -1087,7 +1594,7 @@
         ]
       },
       "dedupeKey": "ingenieure geologue geotechnicien|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "0263aaa1424349ea",
@@ -1120,7 +1627,7 @@
         ]
       },
       "dedupeKey": "ingenieure electromecanicien hydromecanicien mecanicien|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "aa47324765fe7eaa",
@@ -1152,7 +1659,7 @@
         ]
       },
       "dedupeKey": "medecin de travail|axa services maroc|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "810847aaa089acc0",
@@ -1185,7 +1692,7 @@
         ]
       },
       "dedupeKey": "ingenieure planification et mobilite junior senior|cid sala al|sala al jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "7e0287cec60a9919",
@@ -1219,7 +1726,7 @@
         ]
       },
       "dedupeKey": "conseillerere client bilingue fr dutch - jusqua 15000 dhs|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "18705ab57d7c95ef",
@@ -1252,7 +1759,7 @@
         ]
       },
       "dedupeKey": "conseiller client bilingue italienfrancais|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "39b37c3dcf5d42e4",
@@ -1285,7 +1792,7 @@
         ]
       },
       "dedupeKey": "experte en support assistance technique francophone hf|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "a1f48c8addfda92e",
@@ -1318,206 +1825,7 @@
         ]
       },
       "dedupeKey": "conseiller client hispanophone live chat back-office hf|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "a72672c7a231f77f",
-      "title": "Real-Time Analyst (RTA) Bilingue FR / ENG (H/F)",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "1-3",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-real-time-analyst-rta-bilingue-fr-eng-hf-recrutement-marketing-call-center-rabat-189405.html",
-      "sourceId": "offre-emploi-real-time-analyst-rta-bilingue-fr-eng-hf-recrutement-marketing-call-center-rabat-189405.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Real-Time Analyst (RTA) Bilingue FR / ENG (H/F) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "real-time analyst rta bilingue fr eng hf|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "88e858e86625ab44",
-      "title": "Conseiller(ère) Commercial(e) en PRDV",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Vente",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillerere-commerciale-en-prdv-recrutement-marketing-call-center-rabat-189128.html",
-      "sourceId": "offre-emploi-conseillerere-commerciale-en-prdv-recrutement-marketing-call-center-rabat-189128.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "vente"
-      ],
-      "ourSnippet": "Poste de Conseiller(ère) Commercial(e) en PRDV a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseillerere commerciale en prdv|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "517a7a26c4c162ec",
-      "title": "Conseiller client bilingue néerlandais + français",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseiller-client-bilingue-neerlandais-francais-recrutement-marketing-call-center-rabat-188604.html",
-      "sourceId": "offre-emploi-conseiller-client-bilingue-neerlandais-francais-recrutement-marketing-call-center-rabat-188604.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseiller client bilingue néerlandais + français a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseiller client bilingue neerlandais francais|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "a474e8109a316344",
-      "title": "Conseillers commerciaux B2B en télétravail - 6 000 DH net + primes déplafonnées - CDI",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "salary": "000 DH",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-conseillers-commerciaux-b2b-en-teletravail---6-000-dh-net-primes-deplafonnees---cdi-recrutement-marketing-call-center-rabat-189219.html",
-      "sourceId": "offre-emploi-conseillers-commerciaux-b2b-en-teletravail---6-000-dh-net-primes-deplafonnees---cdi-recrutement-marketing-call-center-rabat-189219.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Conseillers commerciaux B2B en télétravail - 6 000 DH net + primes déplafonnées - CDI a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "conseillers commerciaux b2b en teletravail - 6 000 dh net primes deplafonnees - cdi|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "eacba947a2bfca52",
-      "title": "English-Speaking Customer Service Representative (Night Shift)",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-english-speaking-customer-service-representative-night-shift-recrutement-marketing-call-center-rabat-188605.html",
-      "sourceId": "offre-emploi-english-speaking-customer-service-representative-night-shift-recrutement-marketing-call-center-rabat-188605.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de English-Speaking Customer Service Representative (Night Shift) a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "english-speaking customer service representative night shift|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "f09cdec76e2f93a3",
-      "title": "Agente Backoffice Italofono - Weekend OFF",
-      "company": "Marketing Call Center",
-      "city": "Rabat",
-      "contract": "CDI",
-      "experience": "0",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-31T00:00:00.000Z",
-      "source": "REKRUTE",
-      "sourceUrl": "https://www.rekrute.com/offre-emploi-agente-backoffice-italofono---weekend-off-recrutement-marketing-call-center-rabat-189780.html",
-      "sourceId": "offre-emploi-agente-backoffice-italofono---weekend-off-recrutement-marketing-call-center-rabat-189780.html",
-      "tags": [
-        "rekrute",
-        "marketing call center",
-        "rabat",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Agente Backoffice Italofono - Weekend OFF a Rabat. Contrat CDI. Consulte l'annonce et postule via la source (ReKrute).",
-      "trust": {
-        "level": "Verified",
-        "score": 89,
-        "reasons": [
-          "Plateforme recrutement reputee",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "agente backoffice italofono - weekend off|marketing call center|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "33320e17f3179464",
@@ -1550,7 +1858,7 @@
         ]
       },
       "dedupeKey": "teleconseiller b2b experimente en energies renouvelables casablanca casablanca anhede consult|anhede consult|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "51fa18106703d6f5",
@@ -1580,7 +1888,7 @@
         ]
       },
       "dedupeKey": "teleconseiller b2b experimente en energies renouvelables casablanca|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "3fad2d5e7cf96596",
@@ -1616,7 +1924,7 @@
         ]
       },
       "dedupeKey": "assistante marketing digital et relation client community manager junior temara atelier 7|atelier 7|temara",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "df02e0c29c7a4dc5",
@@ -1644,40 +1952,7 @@
         ]
       },
       "dedupeKey": "assistante marketing digital et relation client community manager junior",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "4c4ffb6d43e9ef88",
-      "title": "Agent de Transit et Douane – El Jadida, TALENTS PARTNERS",
-      "company": "TALENTS PARTNERS",
-      "city": "El Jadida",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-30T14:12:08.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/agent-de-transit-et-douane-el-jadida-talents-partners",
-      "sourceId": "agent-de-transit-et-douane-el-jadida-talents-partners",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "agent transit",
-        "el jadida",
-        "talents partners",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Agent de Transit et Douane – El Jadida, TALENTS PARTNERS a El Jadida. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "agent de transit et douane el jadida talents partners|talents partners|el jadida",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "33728f55ebe6798b",
@@ -1704,42 +1979,7 @@
         ]
       },
       "dedupeKey": "agent de transit et douane",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "9c2dff6d58473d3f",
-      "title": "Technicien spécialisé en génie civil – Temara, SASD",
-      "company": "SASD",
-      "city": "Temara",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-30T14:11:57.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/technicien-specialise-en-genie-civil-temara-sasd",
-      "sourceId": "technicien-specialise-en-genie-civil-temara-sasd",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "sasd",
-        "technicien",
-        "technicien genie civil",
-        "technicien specialise",
-        "temara",
-        "general"
-      ],
-      "ourSnippet": "Poste de Technicien spécialisé en génie civil – Temara, SASD a Temara. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien specialise en genie civil temara sasd|sasd|temara",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "ed0f7509c8cbe468",
@@ -1766,42 +2006,7 @@
         ]
       },
       "dedupeKey": "technicien specialise en genie civil",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "73f3d44300ce3f48",
-      "title": "GROUPE BUILDING recrute : Comptable confirmé(e) (H/F), CDI, Skhirate-Témara – Temara, GROUPE BUILDING",
-      "company": "GROUPE BUILDING",
-      "city": "Temara",
-      "contract": "CDI",
-      "remote": "Unknown",
-      "category": "Comptabilite",
-      "postedAt": "2026-12-29T16:05:26.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/groupe-building-recrute-comptable-confirmee-h-f-cdi-skhirate-temara-temara-groupe-building",
-      "sourceId": "groupe-building-recrute-comptable-confirmee-h-f-cdi-skhirate-temara-temara-groupe-building",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "comptable",
-        "comptable confirme",
-        "groupe building",
-        "temara",
-        "comptabilite"
-      ],
-      "ourSnippet": "Poste de GROUPE BUILDING recrute : Comptable confirmé(e) (H/F), CDI, Skhirate-Témara – Temara, GROUPE BUILDING a Temara. Contrat CDI. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "groupe building recrute comptable confirmee hf cdi skhirate-temara temara groupe building|groupe building|temara",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "e2b59c4e354ac5b6",
@@ -1829,41 +2034,7 @@
         ]
       },
       "dedupeKey": "groupe building recrute comptable confirmee hf cdi skhirate-temara",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "8f888ba2a678bc9d",
-      "title": "WE ARE HIRING!!! Stage en Ressources Humaines & Intelligence Artificielle (RH + IA) – Marrakech – Marrakech, Orchid Island Real Estate",
-      "company": "Orchid Island Real Estate",
-      "city": "Marrakech",
-      "contract": "Stage",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-29T16:05:20.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/we-are-hiring-stage-en-ressources-humaines-intelligence-artificielle-rh-ia-marrakech-marrakech-orchid-island-real-estate",
-      "sourceId": "we-are-hiring-stage-en-ressources-humaines-intelligence-artificielle-rh-ia-marrakech-marrakech-orchid-island-real-estate",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "marrakech",
-        "orchid island real estate",
-        "ressources humaines",
-        "general"
-      ],
-      "ourSnippet": "Poste de WE ARE HIRING!!! Stage en Ressources Humaines & Intelligence Artificielle (RH + IA) – Marrakech – Marrakech, Orchid Island Real Estate a Marrakech. Contrat Stage. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "we are hiring stage en ressources humaines intelligence artificielle rh ia marrakech marrakech orchid island real estate|orchid island real estate|marrakech",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "e27335d42bee2d11",
@@ -1894,40 +2065,7 @@
         ]
       },
       "dedupeKey": "we are hiring stage en ressources humaines intelligence artificielle rh ia marrakech|marrakech",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "3cd9a338bfb057d1",
-      "title": "Offre de stage – Outils IA et automatisation – Casablanca, Générale d’Electricité et Domotique",
-      "company": "Générale d’Electricité et Domotique",
-      "city": "Casablanca",
-      "contract": "Stage",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-29T10:47:09.000Z",
-      "source": "EMPLOI_MAROC",
-      "sourceUrl": "https://www.emplois.co/offre-de-stage-outils-ia-et-automatisation-casablanca-generale-delectricite-et-domotique",
-      "sourceId": "offre-de-stage-outils-ia-et-automatisation-casablanca-generale-delectricite-et-domotique",
-      "tags": [
-        "emploi-maroc",
-        "rss",
-        "casablanca",
-        "generale delectricite et domotique",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Offre de stage – Outils IA et automatisation – Casablanca, Générale d’Electricité et Domotique a Casablanca. Contrat Stage. Consulte l'annonce et postule via la source (Emplois.co).",
-      "trust": {
-        "level": "Verified",
-        "score": 84,
-        "reasons": [
-          "Plateforme emploi marocaine",
-          "Entreprise renseignee",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "offre de stage outils ia et automatisation casablanca generale delectricite et domotique|generale delectricite et domotique|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "2a9d0935d5bd1140",
@@ -1955,7 +2093,7 @@
         ]
       },
       "dedupeKey": "offre de stage outils ia et automatisation",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "a0ac1b83c22b87b7",
@@ -1982,7 +2120,7 @@
         ]
       },
       "dedupeKey": "assistante commerciale organisatrice devenements",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "35f6e59831edeae0",
@@ -2009,7 +2147,7 @@
         ]
       },
       "dedupeKey": "commerciale chargee daffaires voitures motos quads",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "bf8efe3178dba86c",
@@ -2036,7 +2174,7 @@
         ]
       },
       "dedupeKey": "chargee de paie hf",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "4d2e714f9744437c",
@@ -2067,7 +2205,7 @@
         ]
       },
       "dedupeKey": "gerante dagence de location de voitures casablanca et environs|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "5fe55952b7c9a086",
@@ -2094,151 +2232,7 @@
         ]
       },
       "dedupeKey": "ingenieure etudes et exploitation miniere open pit hf",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "4ab3a63dbe28618f",
-      "title": "Agent comptable Fournisseurs",
-      "remote": "Unknown",
-      "category": "Comptabilite",
-      "postedAt": "2026-12-25T15:10:21.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/agent-comptable-fournisseurs-casablanca-ecu-worldwide-morocco",
-      "sourceId": "agent-comptable-fournisseurs-casablanca-ecu-worldwide-morocco",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "comptabilite"
-      ],
-      "ourSnippet": "Poste de Agent comptable Fournisseurs au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 64,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "agent comptable fournisseurs",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "b18f23cfaa4a7c8d",
-      "title": "Technicien électromécanicien SAV – Rabat",
-      "city": "Rabat",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-25T15:10:18.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/technicien-electromecanicien-sav-rabat-rabat-carrefour-medical",
-      "sourceId": "technicien-electromecanicien-sav-rabat-rabat-carrefour-medical",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "rabat",
-        "general"
-      ],
-      "ourSnippet": "Poste de Technicien électromécanicien SAV – Rabat a Rabat. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 66,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technicien electromecanicien sav rabat|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "c132b878462b6f53",
-      "title": "Commercial ou commerciale – Rabat (Agdal)",
-      "city": "Rabat",
-      "remote": "Unknown",
-      "category": "Vente",
-      "postedAt": "2026-12-25T15:10:15.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/commercial-ou-commerciale-rabat-agdal-rabat-carrefour-medical",
-      "sourceId": "commercial-ou-commerciale-rabat-agdal-rabat-carrefour-medical",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "rabat",
-        "vente"
-      ],
-      "ourSnippet": "Poste de Commercial ou commerciale – Rabat (Agdal) a Rabat. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 66,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "commercial ou commerciale rabat agdal|rabat",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "0f309ac7212f5450",
-      "title": "Technical Support– Kénitra",
-      "remote": "Unknown",
-      "category": "Tech",
-      "postedAt": "2026-12-24T20:26:09.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/technical-support-kenitra-kenitra-call-it-dev",
-      "sourceId": "technical-support-kenitra-kenitra-call-it-dev",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "tech"
-      ],
-      "ourSnippet": "Poste de Technical Support– Kénitra au Maroc. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 64,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "technical support kenitra",
-      "createdAt": "2027-01-01T13:35:08.513Z"
-    },
-    {
-      "id": "031fa5d63dd26d55",
-      "title": "Nous recherchons notre future Ambassadrice d’Accueil Premium à Casablanca",
-      "city": "Casablanca",
-      "remote": "Unknown",
-      "category": "General",
-      "postedAt": "2026-12-24T20:25:33.000Z",
-      "source": "OFFRES_EMPLOI",
-      "sourceUrl": "https://www.emplois.co/nous-recherchons-notre-future-ambassadrice-daccueil-premium-a-casablanca-casablanca-carspremuim",
-      "sourceId": "nous-recherchons-notre-future-ambassadrice-daccueil-premium-a-casablanca-casablanca-carspremuim",
-      "tags": [
-        "offres-emploi",
-        "rss",
-        "casablanca",
-        "general"
-      ],
-      "ourSnippet": "Poste de Nous recherchons notre future Ambassadrice d’Accueil Premium à Casablanca a Casablanca. Consulte l'annonce et postule via la source (Offres-emploi.ma).",
-      "trust": {
-        "level": "Verified",
-        "score": 66,
-        "reasons": [
-          "Moteur emploi aggregateur",
-          "Entreprise absente",
-          "Ville precise",
-          "Date publiee"
-        ]
-      },
-      "dedupeKey": "nous recherchons notre future ambassadrice daccueil premium a casablanca|casablanca",
-      "createdAt": "2027-01-01T13:35:08.513Z"
+      "createdAt": "2027-01-02T12:07:35.419Z"
     },
     {
       "id": "9f6900301d3fe921",
